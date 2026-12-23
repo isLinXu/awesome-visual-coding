@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="154" viewBox="0 0 1200 154" role="img" aria-label="Awesome Visual Coding">
+<title>Awesome Visual Coding</title>
+<rect width="1200" height="154" fill="#0D1117"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', Roboto, sans-serif">
+<rect x="0.0" y="0" width="200.0" height="5" fill="#FF6B6B"/>
+<rect x="200.0" y="0" width="200.0" height="5" fill="#4ECDC4"/>
+<rect x="400.0" y="0" width="200.0" height="5" fill="#58A6FF"/>
+<rect x="600.0" y="0" width="200.0" height="5" fill="#F7B731"/>
+<rect x="800.0" y="0" width="200.0" height="5" fill="#A55EEA"/>
+<rect x="1000.0" y="0" width="200.0" height="5" fill="#26DE81"/>
+<text x="48" y="62" font-size="27" font-weight="700" fill="#E6EDF3" letter-spacing="-0.4">Visual Coding · Coding 会统一一切</text>
+<text x="49" y="88" font-size="13" fill="#8B949E">每天从 arXiv / HF / GitHub 抓取 · 打分归类 · 去重排序 · 自动提交</text>
+<text x="1152" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">173k</text>
+<text x="1152" y="84" font-size="11" text-anchor="end" fill="#8B949E">累计 star</text>
+<text x="1048" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">121</text>
+<text x="1048" y="84" font-size="11" text-anchor="end" fill="#8B949E">个项目</text>
+<text x="944" y="62" font-size="25" font-weight="700" text-anchor="end" fill="#E6EDF3">193</text>
+<text x="944" y="84" font-size="11" text-anchor="end" fill="#8B949E">篇论文</text>
+<rect x="48.0" y="110" width="146.0" height="24" rx="12" fill="#FF6B6B" fill-opacity="0.12"/>
+<circle cx="58.0" cy="122" r="3" fill="#FF6B6B"/>
+<text x="65.0" y="126" font-size="10.5" fill="#FF6B6B">🧩 Unified Code-as-Rep</text>
+<rect x="201.0" y="110" width="163.3" height="24" rx="12" fill="#4ECDC4" fill-opacity="0.12"/>
+<circle cx="211.0" cy="122" r="3" fill="#4ECDC4"/>
+<text x="218.0" y="126" font-size="10.5" fill="#4ECDC4">✏️ SVG &amp; Vector Graphics</text>
+<rect x="371.3" y="110" width="169.1" height="24" rx="12" fill="#58A6FF" fill-opacity="0.12"/>
+<circle cx="381.3" cy="122" r="3" fill="#58A6FF"/>
+<text x="388.3" y="126" font-size="10.5" fill="#58A6FF">🌐 UI, Web &amp; Frontend Code</text>
+<rect x="547.4" y="110" width="169.1" height="24" rx="12" fill="#F7B731" fill-opacity="0.12"/>
+<circle cx="557.4" cy="122" r="3" fill="#F7B731"/>
+<text x="564.4" y="126" font-size="10.5" fill="#F7B731">📊 Charts, Diagrams &amp; TikZ</text>
+<rect x="723.5" y="110" width="198.0" height="24" rx="12" fill="#A55EEA" fill-opacity="0.12"/>
+<circle cx="733.5" cy="122" r="3" fill="#A55EEA"/>
+<text x="740.5" y="126" font-size="10.5" fill="#A55EEA">🧊 3D, CAD, Shader &amp; Scene Code</text>
+<rect x="928.5" y="110" width="186.4" height="24" rx="12" fill="#26DE81" fill-opacity="0.12"/>
+<circle cx="938.5" cy="122" r="3" fill="#26DE81"/>
+<text x="945.5" y="126" font-size="10.5" fill="#26DE81">🎬 Animation &amp; Code Reasoning</text>
+</g>
+</svg>
