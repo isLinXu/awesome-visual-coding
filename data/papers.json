@@ -1,0 +1,2128 @@
+{
+  "updated": "2026-12-23T07:21:48Z",
+  "papers": {
+    "2612.30448": {
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30448",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 5.0,
+      "primary_category": "",
+      "first_seen": "2026-12-18"
+    },
+    "2612.20154": {
+      "title": "CoTAG: Post-Training Visual Autoregressive Models in Native Code Space",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20154",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-12"
+    },
+    "2612.15631": {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 18.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-09"
+    },
+    "2612.15424": {
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15424",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 17.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-12-09"
+    },
+    "2612.14575": {
+      "title": "Code-Native Visual Intelligence",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14575",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.06767": {
+      "title": "A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06767",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-12-04"
+    },
+    "2611.39699": {
+      "title": "CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation",
+      "published": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39699",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-29"
+    },
+    "2611.37943": {
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37943",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-27"
+    },
+    "2611.36351": {
+      "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36351",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-26"
+    },
+    "2611.18668": {
+      "title": "UMM-JEPA: Generative Pretraining via Masked Next-Scale Representation Prediction for Unified Multimodal Models",
+      "published": "2026-10-26",
+      "url": "https://arxiv.org/abs/2611.18668",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-26"
+    },
+    "2610.23230": {
+      "title": "RAP: A Dataset for Paper-to-Poster Generation via Declarative Markup from Human-Crafted Exemplars",
+      "published": "2026-10-16",
+      "url": "https://arxiv.org/abs/2610.23230",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-16"
+    },
+    "2610.19025": {
+      "title": "How Far Can Coding Agents Go in Visual Generation?",
+      "published": "2026-10-13",
+      "url": "https://arxiv.org/abs/2610.19025",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-13"
+    },
+    "2610.16552": {
+      "title": "Making Language the Low-Rate Code of Vision: Successive Refinement from Words to Pixels",
+      "published": "2026-10-12",
+      "url": "https://arxiv.org/abs/2610.16552",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-12"
+    },
+    "2610.10066": {
+      "title": "From Pixel to Coding: Evaluating the Figure Reproduction Capabilities of MLLMs",
+      "published": "2026-10-07",
+      "url": "https://arxiv.org/abs/2610.10066",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-07"
+    },
+    "2609.29718": {
+      "title": "PPTBench: Can Coding Agents Reconstruct the Visual World through Structured, Editable Slides",
+      "published": "2026-08-31",
+      "url": "https://arxiv.org/abs/2609.29718",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-08-31"
+    },
+    "2608.27893": {
+      "title": "CommerceVibe: Learning to Design E-Commerce Creatives as Executable Visual Code via Dual-Feedback Reinforcement Learning",
+      "published": "2026-08-28",
+      "url": "https://arxiv.org/abs/2608.27893",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-28"
+    },
+    "2608.17550": {
+      "title": "Code as Representation: A Compilable Parsing Paradigm for Academic Documents",
+      "published": "2026-08-18",
+      "url": "https://arxiv.org/abs/2608.17550",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-18"
+    },
+    "2608.16284": {
+      "title": "TransAnyText: Translating Arbitrary Text in E-commerce Images via Structured Visual Generation",
+      "published": "2026-08-17",
+      "url": "https://arxiv.org/abs/2608.16284",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-17"
+    },
+    "2607.22738": {
+      "title": "Nova3D: Code-Native Generation of Programmable 3D Assets",
+      "published": "2026-07-22",
+      "url": "https://arxiv.org/abs/2607.22738",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-07-22"
+    },
+    "2606.27747": {
+      "title": "UNICS: Multilingual Code Search via Unified Pseudocode and Contrastive Transfer Learning",
+      "published": "2026-06-26",
+      "url": "https://arxiv.org/abs/2606.27747",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-06-26"
+    },
+    "2606.17696": {
+      "title": "FllumaOne: A Code-Native Multimodal CAD Dataset with Executable Programs and Kernel-Validated Feature Histories",
+      "published": "2026-06-16",
+      "url": "https://arxiv.org/abs/2606.17696",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-06-16"
+    },
+    "2606.18249": {
+      "title": "Unified Multimodal Autoregressive Modeling with Shared Context-Visual Tokenizer is Key to Unification",
+      "published": "2026-06-16",
+      "url": "https://arxiv.org/abs/2606.18249",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-06-16"
+    },
+    "2606.16806": {
+      "title": "LLM-based Visual Code Completion for Aerospace Geometric Design",
+      "published": "2026-06-15",
+      "url": "https://arxiv.org/abs/2606.16806",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-06-15"
+    },
+    "2606.02569": {
+      "title": "AdaCodec: A Predictive Visual Code for Video MLLMs",
+      "published": "2026-06-01",
+      "url": "https://arxiv.org/abs/2606.02569",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-06-01"
+    },
+    "2605.30673": {
+      "title": "TeachObs: A Human-Validated Benchmark for Multimodal Teaching Observation and Model Evaluation",
+      "published": "2026-05-29",
+      "url": "https://arxiv.org/abs/2605.30673",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-05-29"
+    },
+    "2605.08763": {
+      "title": "When LLMs Team Up: A Coordinated Attack Framework for Automated Cyber Intrusions",
+      "published": "2026-05-09",
+      "url": "https://arxiv.org/abs/2605.08763",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CR",
+      "first_seen": "2026-05-09"
+    },
+    "2604.08713": {
+      "title": "An Eye for Trust: An Exploration of Developers' Trust Perceptions Through Urgency and Reputation",
+      "published": "2026-04-09",
+      "url": "https://arxiv.org/abs/2604.08713",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-04-09"
+    },
+    "2602.14093": {
+      "title": "GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training",
+      "published": "2026-02-15",
+      "url": "https://arxiv.org/abs/2602.14093",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-02-15"
+    },
+    "2602.17690": {
+      "title": "DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation",
+      "published": "2026-02-06",
+      "url": "https://arxiv.org/abs/2602.17690",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-02-06"
+    },
+    "2602.01576": {
+      "title": "Generative Visual Code Mobile World Models",
+      "published": "2026-02-02",
+      "url": "https://arxiv.org/abs/2602.01576",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 17.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-02-02"
+    },
+    "2601.20742": {
+      "title": "Compression Tells Intelligence: Visual Coding, Visual Token Technology, and the Unification",
+      "published": "2026-01-28",
+      "url": "https://arxiv.org/abs/2601.20742",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-01-28"
+    },
+    "2601.09213": {
+      "title": "SpikeVAEDiff: Neural Spike-based Natural Visual Scene Reconstruction via VD-VAE and Versatile Diffusion",
+      "published": "2026-01-14",
+      "url": "https://arxiv.org/abs/2601.09213",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-01-14"
+    },
+    "2612.27804": {
+      "title": "Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27804",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-17"
+    },
+    "2612.18432": {
+      "title": "LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18432",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-11"
+    },
+    "2612.16386": {
+      "title": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16386",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 15.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.16979": {
+      "title": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16979",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-10"
+    },
+    "2612.15910": {
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15910",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-09"
+    },
+    "2612.11037": {
+      "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11037",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-12-07"
+    },
+    "2611.32327": {
+      "title": "FlowVecFont: Scalable Vector Font Generation via Latent Flow Matching",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32327",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-24"
+    },
+    "2611.23807": {
+      "title": "Sightline: Long-Window Speculative Decoding for Fast SVG Generation",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.23807",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 19.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-18"
+    },
+    "2611.24084": {
+      "title": "From Restoration to Redrawing: Revitalizing Ancient Chinese Characters by SVG Code Generation and Editing",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2611.24084",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 12.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-18"
+    },
+    "2611.17797": {
+      "title": "Vision-as-a-Tool: Visual Harness for Multimodal Agentic Coding",
+      "published": "2026-11-13",
+      "url": "https://arxiv.org/abs/2611.17797",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-13"
+    },
+    "2611.06048": {
+      "title": "SVGFaith: A Two-Layer Meta-Evaluation of Faithfulness Metrics for Text-to-SVG Generation",
+      "published": "2026-11-04",
+      "url": "https://arxiv.org/abs/2611.06048",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-04"
+    },
+    "2609.35242": {
+      "title": "DrawingsDreamer: A Unified Multi-View Engineering Drawings Generation Model",
+      "published": "2026-09-28",
+      "url": "https://arxiv.org/abs/2609.35242",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-28"
+    },
+    "2609.34587": {
+      "title": "IR4RL: Reinforcement Learning from Intermediate Renders for Image-to-Code Generation",
+      "published": "2026-09-28",
+      "url": "https://arxiv.org/abs/2609.34587",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-28"
+    },
+    "2609.30130": {
+      "title": "Multimodal Thinking with Renderable Programs",
+      "published": "2026-09-24",
+      "url": "https://arxiv.org/abs/2609.30130",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-24"
+    },
+    "2609.25270": {
+      "title": "RULER: Instance-aware Rubric Rewards for SVG Generation",
+      "published": "2026-09-21",
+      "url": "https://arxiv.org/abs/2609.25270",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-21"
+    },
+    "2609.14657": {
+      "title": "Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing",
+      "published": "2026-09-13",
+      "url": "https://arxiv.org/abs/2609.14657",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-13"
+    },
+    "2609.06116": {
+      "title": "MM-SVGEdit: A Multimodal-Driven SVG Editing for UI Design",
+      "published": "2026-09-05",
+      "url": "https://arxiv.org/abs/2609.06116",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.HC",
+      "first_seen": "2026-09-05"
+    },
+    "2609.03806": {
+      "title": "SVG-Score: Human-Aligned Evaluation of Text-to-SVG Generation",
+      "published": "2026-09-03",
+      "url": "https://arxiv.org/abs/2609.03806",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 16.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-09-03"
+    },
+    "2608.30689": {
+      "title": "CANVAS: Consistency-Aware Navigation via Visual Adaptive Sampling for Long-Context Text-to-SVG Generation",
+      "published": "2026-08-31",
+      "url": "https://arxiv.org/abs/2608.30689",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-31"
+    },
+    "2608.26544": {
+      "title": "Chart2SVG: Editable SVG Generation from Raster Chart Images",
+      "published": "2026-08-27",
+      "url": "https://arxiv.org/abs/2608.26544",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-08-27"
+    },
+    "2608.28678": {
+      "title": "Evaluating Constrained Iterative Refinement for Scalable Vector Graphics Generation with Off-the-Shelf VLMs",
+      "published": "2026-08-26",
+      "url": "https://arxiv.org/abs/2608.28678",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-26"
+    },
+    "2608.01977": {
+      "title": "SVGEval: A Vision-Grounded Framework for Perceptual-Quality Benchmarking and Evaluation in Text-to-SVG Generation",
+      "published": "2026-08-03",
+      "url": "https://arxiv.org/abs/2608.01977",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 19.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-03"
+    },
+    "2607.27699": {
+      "title": "RefineSVG: Visual Feedback-Driven Reinforcement Learning for Image-to-SVG Generation",
+      "published": "2026-07-30",
+      "url": "https://arxiv.org/abs/2607.27699",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 16.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-07-30"
+    },
+    "2607.28073": {
+      "title": "GVR-Coder: A Visual-Feedback Framework for Structured SVG Generation in Complex Document and Meeting Scenarios",
+      "published": "2026-07-30",
+      "url": "https://arxiv.org/abs/2607.28073",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 15.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-07-30"
+    },
+    "2605.25447": {
+      "title": "GeoSVG-RL: Geometry-Aware Reinforcement Learning for Layout-Constrained Text-to-SVG Diagram Generation",
+      "published": "2026-05-25",
+      "url": "https://arxiv.org/abs/2605.25447",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 13.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-05-25"
+    },
+    "2605.01517": {
+      "title": "VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation",
+      "published": "2026-05-02",
+      "url": "https://arxiv.org/abs/2605.01517",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-05-02"
+    },
+    "2604.20730": {
+      "title": "Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback",
+      "published": "2026-04-22",
+      "url": "https://arxiv.org/abs/2604.20730",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 15.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-04-22"
+    },
+    "2604.17054": {
+      "title": "mEOL: Training-Free Instruction-Guided Multimodal Embedder for Vector Graphics and Image Retrieval",
+      "published": "2026-04-18",
+      "url": "https://arxiv.org/abs/2604.17054",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-04-18"
+    },
+    "2604.11792": {
+      "title": "LottieGPT: Tokenizing Vector Animation for Autoregressive Generation",
+      "published": "2026-04-13",
+      "url": "https://arxiv.org/abs/2604.11792",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-04-13"
+    },
+    "2604.08809": {
+      "title": "Structural Evaluation Metrics for SVG Generation via Leave-One-Out Analysis",
+      "published": "2026-04-09",
+      "url": "https://arxiv.org/abs/2604.08809",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-04-09"
+    },
+    "2604.05072": {
+      "title": "Hierarchical SVG Tokenization: Learning Compact Visual Programs for Scalable Vector Graphics Modeling",
+      "published": "2026-04-06",
+      "url": "https://arxiv.org/abs/2604.05072",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 17.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-04-06"
+    },
+    "2603.16189": {
+      "title": "Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning",
+      "published": "2026-03-17",
+      "url": "https://arxiv.org/abs/2603.16189",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-17"
+    },
+    "2603.13032": {
+      "title": "Multimodal OCR: Parse Anything from Documents",
+      "published": "2026-03-13",
+      "url": "https://arxiv.org/abs/2603.13032",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-13"
+    },
+    "2603.09312": {
+      "title": "IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework",
+      "published": "2026-03-10",
+      "url": "https://arxiv.org/abs/2603.09312",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 25.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-10"
+    },
+    "2602.21461": {
+      "title": "VecGlypher: Unified Vector Glyph Generation with Language Models",
+      "published": "2026-02-25",
+      "url": "https://arxiv.org/abs/2602.21461",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 14.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-02-25"
+    },
+    "2602.21416": {
+      "title": "WildSVG: Towards Reliable SVG Generation Under Real-Word Conditions",
+      "published": "2026-02-24",
+      "url": "https://arxiv.org/abs/2602.21416",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 16.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-02-24"
+    },
+    "2603.29852": {
+      "title": "VectorGym: A Multi-Task Benchmark for SVG Code Generation, Sketching and Editing",
+      "published": "2026-02-22",
+      "url": "https://arxiv.org/abs/2603.29852",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 17.0,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-02-22"
+    },
+    "2602.02820": {
+      "title": "From Tokens to Numbers: Continuous Number Modeling for SVG Generation",
+      "published": "2026-02-02",
+      "url": "https://arxiv.org/abs/2602.02820",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-02-02"
+    },
+    "2612.30813": {
+      "title": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30813",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-18"
+    },
+    "2612.00307": {
+      "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00307",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-30"
+    },
+    "2611.31358": {
+      "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31358",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-23"
+    },
+    "2612.04369": {
+      "title": "Are LLMs producing the sum of the web's parts? Structurally comparing model and human visual corpora",
+      "published": "2026-11-18",
+      "url": "https://arxiv.org/abs/2612.04369",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.SI",
+      "first_seen": "2026-11-18"
+    },
+    "2611.12112": {
+      "title": "LiveWorkspace: Externalizing Visual Understanding as Persistent Shared State for Screenshot-to-Code Agents",
+      "published": "2026-11-09",
+      "url": "https://arxiv.org/abs/2611.12112",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-11-09"
+    },
+    "2610.17861": {
+      "title": "State-Aware Generation of Deployable Websites from Visual Prototypes and Requirements",
+      "published": "2026-10-13",
+      "url": "https://arxiv.org/abs/2610.17861",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-10-13"
+    },
+    "2608.24138": {
+      "title": "Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation",
+      "published": "2026-08-25",
+      "url": "https://arxiv.org/abs/2608.24138",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-25"
+    },
+    "2608.24944": {
+      "title": "Secret MCP: Evidence-Bounded and Context-Isolated Design Specification Generation from Web Screenshots",
+      "published": "2026-08-24",
+      "url": "https://arxiv.org/abs/2608.24944",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-08-24"
+    },
+    "2608.12611": {
+      "title": "From Visual Widgets to UI Code: Efficient Tool-Grounded Generation",
+      "published": "2026-08-12",
+      "url": "https://arxiv.org/abs/2608.12611",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-12"
+    },
+    "2608.03474": {
+      "title": "MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification",
+      "published": "2026-08-04",
+      "url": "https://arxiv.org/abs/2608.03474",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 12.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-04"
+    },
+    "2608.03691": {
+      "title": "Pattern over Pixels: Measuring Pattern Completion Bias in Multimodal Code Generation",
+      "published": "2026-08-04",
+      "url": "https://arxiv.org/abs/2608.03691",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-08-04"
+    },
+    "2607.06306": {
+      "title": "UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation",
+      "published": "2026-07-07",
+      "url": "https://arxiv.org/abs/2607.06306",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-07-07"
+    },
+    "2604.09442": {
+      "title": "UIPress: Bringing Optical Token Compression to UI-to-Code Generation",
+      "published": "2026-04-10",
+      "url": "https://arxiv.org/abs/2604.09442",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 13.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-04-10"
+    },
+    "2604.05839": {
+      "title": "Vision-Guided Iterative Refinement for Frontend Code Generation",
+      "published": "2026-04-07",
+      "url": "https://arxiv.org/abs/2604.05839",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-04-07"
+    },
+    "2604.03561": {
+      "title": "From UI to Code: Mobile Ad Regulation via LLM Unified Static-Dynamic Analysis",
+      "published": "2026-04-04",
+      "url": "https://arxiv.org/abs/2604.03561",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-04-04"
+    },
+    "2603.26648": {
+      "title": "Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
+      "published": "2026-03-27",
+      "url": "https://arxiv.org/abs/2603.26648",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-03-27"
+    },
+    "2604.18591": {
+      "title": "SPRITE: From Static Mockups to Engine-Ready Game UI",
+      "published": "2026-03-18",
+      "url": "https://arxiv.org/abs/2604.18591",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.HC",
+      "first_seen": "2026-03-18"
+    },
+    "2602.19276": {
+      "title": "ComUICoder: Component-based Reusable UI Code Generation for Complex Websites via Semantic Segmentation and Element-wise Feedback",
+      "published": "2026-02-22",
+      "url": "https://arxiv.org/abs/2602.19276",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-02-22"
+    },
+    "2602.05998": {
+      "title": "VisRefiner: Learning from Visual Differences for Screenshot-to-Code Generation",
+      "published": "2026-02-05",
+      "url": "https://arxiv.org/abs/2602.05998",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-02-05"
+    },
+    "2512.20034": {
+      "title": "VSA:Visual-Structural Alignment for UI-to-Code",
+      "published": "2025-12-23",
+      "url": "https://arxiv.org/abs/2512.20034",
+      "categories": [
+        "ui-web-code"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.IR",
+      "first_seen": "2025-12-23"
+    },
+    "2611.41210": {
+      "title": "SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41210",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-30"
+    },
+    "2611.31345": {
+      "title": "Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.31345",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-23"
+    },
+    "2611.27620": {
+      "title": "Sketch2TikZ: Multi-Reward Reinforcement Learning for Converting Hand-Drawn Sketches to Executable TikZ",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27620",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-20"
+    },
+    "2611.10840": {
+      "title": "Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics",
+      "published": "2026-11-07",
+      "url": "https://arxiv.org/abs/2611.10840",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-11-07"
+    },
+    "2610.27626": {
+      "title": "TriGeoBench: A Multimodal Mathematical Geometry Benchmark with Figures and TikZ",
+      "published": "2026-10-20",
+      "url": "https://arxiv.org/abs/2610.27626",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-20"
+    },
+    "2611.00081": {
+      "title": "HistGramBench: Measuring Structural Recovery When Multimodal Models Redraw Historical Mathematical Diagrams as TikZ",
+      "published": "2026-10-18",
+      "url": "https://arxiv.org/abs/2611.00081",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-18"
+    },
+    "2610.14573": {
+      "title": "Learning after Execution with Action-Specific Credit",
+      "published": "2026-10-10",
+      "url": "https://arxiv.org/abs/2610.14573",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-10"
+    },
+    "2610.12954": {
+      "title": "MathVis: Can AI Reason through Drawing? A Benchmark for Mathematical Figure Generation",
+      "published": "2026-10-09",
+      "url": "https://arxiv.org/abs/2610.12954",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-09"
+    },
+    "2609.32413": {
+      "title": "IChart2Code: Benchmarking Multimodal Large Language Models for Interactive Chart Code Generation",
+      "published": "2026-09-26",
+      "url": "https://arxiv.org/abs/2609.32413",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-09-26"
+    },
+    "2609.24210": {
+      "title": "ChartJudgeBench: Evaluating LMM Judges for Chart-to-Code Generation",
+      "published": "2026-09-21",
+      "url": "https://arxiv.org/abs/2609.24210",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-09-21"
+    },
+    "2609.01409": {
+      "title": "EdiTikZ: Scientific Figure Editing from Revision Trajectories",
+      "published": "2026-09-01",
+      "url": "https://arxiv.org/abs/2609.01409",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-09-01"
+    },
+    "2608.17414": {
+      "title": "REChart: Reasoning-Efficient Chart Editing with Large Reasoning Models",
+      "published": "2026-08-18",
+      "url": "https://arxiv.org/abs/2608.17414",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-18"
+    },
+    "2608.15510": {
+      "title": "Who Leads Now? Token-Level Modality Arbitration for Chart-to-Code Generation",
+      "published": "2026-08-16",
+      "url": "https://arxiv.org/abs/2608.15510",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-08-16"
+    },
+    "2608.13441": {
+      "title": "Edit2TikZ: A Comprehensive and Challenging Benchmark for Scientific Figure Editing with TikZ",
+      "published": "2026-08-13",
+      "url": "https://arxiv.org/abs/2608.13441",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-13"
+    },
+    "2608.12262": {
+      "title": "Diagram-MMU: A Multi-Modal Benchmark for Scientific Diagrams",
+      "published": "2026-08-12",
+      "url": "https://arxiv.org/abs/2608.12262",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-12"
+    },
+    "2607.04726": {
+      "title": "What You See Is What You Get: Observation-Aligned Supervision for Chart-to-Code Generation",
+      "published": "2026-07-06",
+      "url": "https://arxiv.org/abs/2607.04726",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-07-06"
+    },
+    "2607.01883": {
+      "title": "PairCoder++: Pair Programming as a Universal Paradigm for Verified Code-Driven Multimodal and Structured-Artifact Generation",
+      "published": "2026-07-02",
+      "url": "https://arxiv.org/abs/2607.01883",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-07-02"
+    },
+    "2606.31732": {
+      "title": "UniCoder: Unified Visual-to-Code Generation via Symbolic Rewards and Reference-Guided Code Optimization",
+      "published": "2026-06-30",
+      "url": "https://arxiv.org/abs/2606.31732",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-06-30"
+    },
+    "2606.10334": {
+      "title": "Self-Distillation Policy Optimization via Visual Feedback: Bridging Code and Visual Artifacts",
+      "published": "2026-06-09",
+      "url": "https://arxiv.org/abs/2606.10334",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-06-09"
+    },
+    "2605.12159": {
+      "title": "ALGOGEN: Tool-Generated Verifiable Traces for Reliable Algorithm Visualization",
+      "published": "2026-05-12",
+      "url": "https://arxiv.org/abs/2605.12159",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-05-12"
+    },
+    "2604.24559": {
+      "title": "Aligned Multi-View Scripts for Universal Chart-to-Code Generation",
+      "published": "2026-04-27",
+      "url": "https://arxiv.org/abs/2604.24559",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-04-27"
+    },
+    "2604.22192": {
+      "title": "CharTide: Data-Centric Chart-to-Code Generation via Tri-Perspective Tuning and Inquiry-Driven Evolution",
+      "published": "2026-04-24",
+      "url": "https://arxiv.org/abs/2604.22192",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 13.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-04-24"
+    },
+    "2606.15693": {
+      "title": "Imperfect Visual Verification for Code Edition : A Case Study on TikZ",
+      "published": "2026-04-09",
+      "url": "https://arxiv.org/abs/2606.15693",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-04-09"
+    },
+    "2604.06079": {
+      "title": "Scientific Graphics Program Synthesis via Dual Self-Consistency Reinforcement Learning",
+      "published": "2026-04-07",
+      "url": "https://arxiv.org/abs/2604.06079",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-04-07"
+    },
+    "2604.01600": {
+      "title": "MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction",
+      "published": "2026-04-02",
+      "url": "https://arxiv.org/abs/2604.01600",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-04-02"
+    },
+    "2603.25804": {
+      "title": "RealChart2Code: Advancing Chart-to-Code Generation with Real Data and Multi-Task Evaluation",
+      "published": "2026-03-26",
+      "url": "https://arxiv.org/abs/2603.25804",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 20.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-03-26"
+    },
+    "2603.22687": {
+      "title": "GeoTikzBridge: Advancing Multimodal Code Generation for Geometric Perception and Reasoning",
+      "published": "2026-03-24",
+      "url": "https://arxiv.org/abs/2603.22687",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-24"
+    },
+    "2603.13224": {
+      "title": "Visual-ERM: Reward Modeling for Visual Equivalence",
+      "published": "2026-03-13",
+      "url": "https://arxiv.org/abs/2603.13224",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-13"
+    },
+    "2603.07936": {
+      "title": "Text to Automata Diagrams: Comparing TikZ Code Generation with Direct Image Synthesis",
+      "published": "2026-03-09",
+      "url": "https://arxiv.org/abs/2603.07936",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-09"
+    },
+    "2603.03072": {
+      "title": "TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning",
+      "published": "2026-03-03",
+      "url": "https://arxiv.org/abs/2603.03072",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-03-03"
+    },
+    "2603.02006": {
+      "title": "Kruskal-EDS: Edge Dynamic Stratification",
+      "published": "2026-03-02",
+      "url": "https://arxiv.org/abs/2603.02006",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.DS",
+      "first_seen": "2026-03-02"
+    },
+    "2602.20291": {
+      "title": "De-rendering, Reasoning, and Repairing Charts with Vision-Language Models",
+      "published": "2026-02-23",
+      "url": "https://arxiv.org/abs/2602.20291",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-02-23"
+    },
+    "2602.10880": {
+      "title": "Chart Specification: Structural Representations for Incentivizing VLM Reasoning in Chart-to-Code Generation",
+      "published": "2026-02-11",
+      "url": "https://arxiv.org/abs/2602.10880",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-02-11"
+    },
+    "2601.04390": {
+      "title": "SciFig: Towards Automating Editable Figure Generation for Scientific Papers",
+      "published": "2026-01-07",
+      "url": "https://arxiv.org/abs/2601.04390",
+      "categories": [
+        "chart-diagram"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-01-07"
+    },
+    "2612.35089": {
+      "title": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35089",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-21"
+    },
+    "2612.23643": {
+      "title": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23643",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-15"
+    },
+    "2612.17181": {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-12-10"
+    },
+    "2612.11712": {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11712",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10776": {
+      "title": "VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived Camera Motion",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10776",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.10754": {
+      "title": "CADeau: Multimodal Generation of CAD Models from Text and Images",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10754",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-07"
+    },
+    "2612.02631": {
+      "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02631",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-01"
+    },
+    "2611.39576": {
+      "title": "Scribe3D: Turning VR Sketch Coordinates into Registered and Editable 3D Part Programs without Training or 2D Detours",
+      "published": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39576",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-29"
+    },
+    "2611.38648": {
+      "title": "EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38648",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-28"
+    },
+    "2611.38444": {
+      "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38444",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-28"
+    },
+    "2611.37246": {
+      "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37246",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-11-27"
+    },
+    "2611.28197": {
+      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28197",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-20"
+    },
+    "2611.09401": {
+      "title": "PhyCAD: Physics-Aware Text-to-CAD Generation via Hierarchical Reinforcement Learning",
+      "published": "2026-11-06",
+      "url": "https://arxiv.org/abs/2611.09401",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-11-06"
+    },
+    "2611.10063": {
+      "title": "Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions",
+      "published": "2026-11-06",
+      "url": "https://arxiv.org/abs/2611.10063",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-11-06"
+    },
+    "2611.03449": {
+      "title": "Intent2CAD: How Semantic-Parametric Supervision Shapes Text-to-CAD Generation",
+      "published": "2026-11-02",
+      "url": "https://arxiv.org/abs/2611.03449",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-02"
+    },
+    "2610.28311": {
+      "title": "From Abstraction to Action: DSLs for Natural Language Abstraction Interpretation and Execution",
+      "published": "2026-10-20",
+      "url": "https://arxiv.org/abs/2610.28311",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 3.5,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-10-20"
+    },
+    "2611.00076": {
+      "title": "CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD",
+      "published": "2026-10-16",
+      "url": "https://arxiv.org/abs/2611.00076",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-16"
+    },
+    "2610.15681": {
+      "title": "Rethinking Human Intent-to-CAD: Parametric CAD Model Generation via Cooperative Multi-Task Alignment and Spatial-Aware Reinforcement Learning",
+      "published": "2026-10-11",
+      "url": "https://arxiv.org/abs/2610.15681",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-11"
+    },
+    "2610.11954": {
+      "title": "Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion",
+      "published": "2026-10-08",
+      "url": "https://arxiv.org/abs/2610.11954",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-08"
+    },
+    "2610.04262": {
+      "title": "CADForge: Agentic Single-View CAD Reconstruction with Explicit Geometry Reasoning",
+      "published": "2026-10-03",
+      "url": "https://arxiv.org/abs/2610.04262",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-10-03"
+    },
+    "2610.03799": {
+      "title": "StepCAD: Mesh-to-CAD Code Generation via LLM Policy and Geometry-Guided Search",
+      "published": "2026-10-01",
+      "url": "https://arxiv.org/abs/2610.03799",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-01"
+    },
+    "2609.07434": {
+      "title": "CIT-CAD: Constraint Intent Tree-based CAD Code Generation and Verification",
+      "published": "2026-09-07",
+      "url": "https://arxiv.org/abs/2609.07434",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-09-07"
+    },
+    "2609.05559": {
+      "title": "LLM-Aided Design for Manufacturing: A Multi-Agent System for Intent-Preserving Redesign of CAD for Improved Manufacturability",
+      "published": "2026-09-03",
+      "url": "https://arxiv.org/abs/2609.05559",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CE",
+      "first_seen": "2026-09-03"
+    },
+    "2608.24020": {
+      "title": "IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views",
+      "published": "2026-08-25",
+      "url": "https://arxiv.org/abs/2608.24020",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-25"
+    },
+    "2608.24760": {
+      "title": "ExpConCAD: Experience-Guided Text-to-CAD Generation from Shape Descriptions with Implicit Spatial Constraints",
+      "published": "2026-08-25",
+      "url": "https://arxiv.org/abs/2608.24760",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-08-25"
+    },
+    "2608.28669": {
+      "title": "MIRAGE-CAD: Construction-Mediated Multimodal Generation of Executable CAD Programs",
+      "published": "2026-08-24",
+      "url": "https://arxiv.org/abs/2608.28669",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-24"
+    },
+    "2608.21447": {
+      "title": "BIMScript: Material-Aware Structured Scene Programs for BIM Ingestion",
+      "published": "2026-08-19",
+      "url": "https://arxiv.org/abs/2608.21447",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-08-19"
+    },
+    "2608.05714": {
+      "title": "RA-CAD: Learning Post-Execution Critique for State-Aware Text-to-CAD Generation",
+      "published": "2026-08-06",
+      "url": "https://arxiv.org/abs/2608.05714",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-08-06"
+    },
+    "2607.28050": {
+      "title": "IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD",
+      "published": "2026-07-30",
+      "url": "https://arxiv.org/abs/2607.28050",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 12.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-07-30"
+    },
+    "2607.27558": {
+      "title": "Drawing-Recode: Annotation Grounding for Parametric CAD Code Generation from Raster 2D CAD Drawings",
+      "published": "2026-07-30",
+      "url": "https://arxiv.org/abs/2607.27558",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-07-30"
+    },
+    "2607.23191": {
+      "title": "Wrong Design Intent Is Worse Than Never Conditioning: A Derangement-Control Diagnosis of Header Conditioning in CAD Program Completion",
+      "published": "2026-07-25",
+      "url": "https://arxiv.org/abs/2607.23191",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-07-25"
+    },
+    "2607.08891": {
+      "title": "Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models",
+      "published": "2026-07-09",
+      "url": "https://arxiv.org/abs/2607.08891",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.0,
+      "primary_category": "cs.CE",
+      "first_seen": "2026-07-09"
+    },
+    "2607.05750": {
+      "title": "ArtisanCAD: An Industrial-Level CAD Agent with Expert-Grounded Knowledge Distillation",
+      "published": "2026-07-07",
+      "url": "https://arxiv.org/abs/2607.05750",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-07-07"
+    },
+    "2607.05123": {
+      "title": "ASSEMCAD: Production-Ready CAD Assembly Generation from Natural Language",
+      "published": "2026-07-06",
+      "url": "https://arxiv.org/abs/2607.05123",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-07-06"
+    },
+    "2607.02346": {
+      "title": "Recovery Algorithm for Correlated Errors in Permutation-Invariant Quantum Codes",
+      "published": "2026-07-02",
+      "url": "https://arxiv.org/abs/2607.02346",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 3.5,
+      "primary_category": "quant-ph",
+      "first_seen": "2026-07-02"
+    },
+    "2606.01869": {
+      "title": "WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis",
+      "published": "2026-06-01",
+      "url": "https://arxiv.org/abs/2606.01869",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 8.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-06-01"
+    },
+    "2605.18430": {
+      "title": "Text2CAD-Bench: A Benchmark for LLM-based Text-to-Parametric CAD Generation",
+      "published": "2026-05-18",
+      "url": "https://arxiv.org/abs/2605.18430",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-05-18"
+    },
+    "2605.14700": {
+      "title": "SR-Platform: An Agentic Pipeline for Natural Language-Driven Robot Simulation Environment Synthesis",
+      "published": "2026-05-14",
+      "url": "https://arxiv.org/abs/2605.14700",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-05-14"
+    },
+    "2605.10865": {
+      "title": "BenchCAD: A Comprehensive, Industry-Standard Benchmark for Programmatic CAD",
+      "published": "2026-05-11",
+      "url": "https://arxiv.org/abs/2605.10865",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-05-11"
+    },
+    "2605.05572": {
+      "title": "Text-to-CAD Retrieval: a Strong Baseline",
+      "published": "2026-05-07",
+      "url": "https://arxiv.org/abs/2605.05572",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-05-07"
+    },
+    "2604.10075": {
+      "title": "Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD",
+      "published": "2026-04-11",
+      "url": "https://arxiv.org/abs/2604.10075",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-04-11"
+    },
+    "2603.26512": {
+      "title": "CADSmith: Multi-Agent CAD Generation with Programmatic Geometric Validation",
+      "published": "2026-03-27",
+      "url": "https://arxiv.org/abs/2603.26512",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-03-27"
+    },
+    "2603.12712": {
+      "title": "Design-Specification Tiling for ICL-based CAD Code Generation",
+      "published": "2026-03-13",
+      "url": "https://arxiv.org/abs/2603.12712",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.SE",
+      "first_seen": "2026-03-13"
+    },
+    "2603.11831": {
+      "title": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
+      "published": "2026-03-12",
+      "url": "https://arxiv.org/abs/2603.11831",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-12"
+    },
+    "2603.29847": {
+      "title": "CADReasoner: Iterative Program Editing for CAD Reverse Engineering",
+      "published": "2026-02-18",
+      "url": "https://arxiv.org/abs/2603.29847",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-02-18"
+    },
+    "2602.16317": {
+      "title": "CADEvolve: Creating Realistic CAD via Program Evolution",
+      "published": "2026-02-18",
+      "url": "https://arxiv.org/abs/2602.16317",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 4.5,
+      "primary_category": "cs.GR",
+      "first_seen": "2026-02-18"
+    },
+    "2602.03045": {
+      "title": "Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation",
+      "published": "2026-02-03",
+      "url": "https://arxiv.org/abs/2602.03045",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 5.5,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-02-03"
+    },
+    "2601.12641": {
+      "title": "STEP-LLM: Generating CAD STEP Models from Natural Language with Large Language Models",
+      "published": "2026-01-19",
+      "url": "https://arxiv.org/abs/2601.12641",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-01-19"
+    },
+    "2512.23333": {
+      "title": "CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation",
+      "published": "2025-12-29",
+      "url": "https://arxiv.org/abs/2512.23333",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 10.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2025-12-29"
+    },
+    "2612.29253": {
+      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29253",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "",
+      "first_seen": "2026-12-17"
+    },
+    "2612.10470": {
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10470",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.RO",
+      "first_seen": "2026-12-07"
+    },
+    "2611.34813": {
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34813",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-25"
+    },
+    "2611.08294": {
+      "title": "ManimCode: Learning Visual Self-Correction for Educational Animation",
+      "published": "2026-11-05",
+      "url": "https://arxiv.org/abs/2611.08294",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 16.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-11-05"
+    },
+    "2610.26860": {
+      "title": "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory",
+      "published": "2026-10-19",
+      "url": "https://arxiv.org/abs/2610.26860",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 4.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-10-19"
+    },
+    "2610.22341": {
+      "title": "3DCodeVerse: Exploring 3D Worlds as Code",
+      "published": "2026-10-15",
+      "url": "https://arxiv.org/abs/2610.22341",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-15"
+    },
+    "2610.07982": {
+      "title": "M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding",
+      "published": "2026-10-06",
+      "url": "https://arxiv.org/abs/2610.07982",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-10-06"
+    },
+    "2606.30296": {
+      "title": "ManimAgent: Self-Evolving Multimodal Agents for Visual Education",
+      "published": "2026-06-29",
+      "url": "https://arxiv.org/abs/2606.30296",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 9.5,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-06-29"
+    },
+    "2606.16811": {
+      "title": "Scaling LLM Reasoning from Minimal Labels: A Semi-Supervised Framework with a Lightweight Verifier",
+      "published": "2026-06-15",
+      "url": "https://arxiv.org/abs/2606.16811",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-06-15"
+    },
+    "2606.09239": {
+      "title": "Orange Lab: Lowering Barriers to Data Mining through Embedded Interactive Workflows",
+      "published": "2026-06-08",
+      "url": "https://arxiv.org/abs/2606.09239",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.LG",
+      "first_seen": "2026-06-08"
+    },
+    "2606.03626": {
+      "title": "TurtleAI: Benchmarking Multimodal Models for Visual Programming in Turtle Graphics",
+      "published": "2026-06-02",
+      "url": "https://arxiv.org/abs/2606.03626",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-06-02"
+    },
+    "2606.00692": {
+      "title": "Grid Programs: A Two-Dimensional, Variable-Free Model of Computation",
+      "published": "2026-05-30",
+      "url": "https://arxiv.org/abs/2606.00692",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.PL",
+      "first_seen": "2026-05-30"
+    },
+    "2605.15227": {
+      "title": "NIMO Controller: a self-driving laboratory orchestrator based on the Model Context Protocol",
+      "published": "2026-05-13",
+      "url": "https://arxiv.org/abs/2605.15227",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-05-13"
+    },
+    "2604.18364": {
+      "title": "Training and Agentic Inference Strategies for LLM-based Manim Animation Generation",
+      "published": "2026-04-20",
+      "url": "https://arxiv.org/abs/2604.18364",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 7.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-04-20"
+    },
+    "2604.05266": {
+      "title": "LLM2Manim: Pedagogy-Aware AI Generation of STEM Animations",
+      "published": "2026-04-07",
+      "url": "https://arxiv.org/abs/2604.05266",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 10.0,
+      "primary_category": "cs.MM",
+      "first_seen": "2026-04-07"
+    },
+    "2603.00905": {
+      "title": "pySpatial: Generating 3D Visual Programs for Zero-Shot Spatial Reasoning",
+      "published": "2026-03-01",
+      "url": "https://arxiv.org/abs/2603.00905",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-03-01"
+    },
+    "2512.20934": {
+      "title": "Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning",
+      "published": "2025-12-24",
+      "url": "https://arxiv.org/abs/2512.20934",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2025-12-24"
+    },
+    "2612.07890": {
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 6.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-04"
+    },
+    "2605.13501": {
+      "title": "Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation",
+      "published": "2026-05-13",
+      "url": "https://arxiv.org/abs/2605.13501",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 3.0,
+      "primary_category": "cs.AR",
+      "first_seen": "2026-05-13"
+    },
+    "2603.14239": {
+      "title": "QiMeng-CodeV-SVA: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis",
+      "published": "2026-03-15",
+      "url": "https://arxiv.org/abs/2603.14239",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CL",
+      "first_seen": "2026-03-15"
+    }
+  }
+}

@@ -1,0 +1,473 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Awesome Visual Coding — 抓取与跟踪配置
+#
+# 所有自动化行为都由这个文件驱动，改这里不需要改代码。
+# · 新增赛道 = 复制一个 category 块（记得在 docs/ 下建同名文档）
+# · 调宽/收窄 = 改 arxiv_queries 与 keywords
+# · 屏蔽噪声 = 加到 negative
+# ─────────────────────────────────────────────────────────────────────────────
+
+meta:
+  repo: "isLinXu/awesome-visual-coding"
+  title: "Awesome Visual Coding"
+  lookback_days: 45
+  arxiv_max_per_query: 80
+  min_score: 3.0
+  max_rows_per_doc: 1000
+  filters:
+    require_strong: true
+    modality_anchors:
+      - visual
+      - vision
+      - image
+      - images
+      - video
+      - svg
+      - vector
+      - chart
+      - plot
+      - diagram
+      - tikz
+      - html
+      - css
+      - webpage
+      - frontend
+      - ui
+      - gui
+      - 3d
+      - cad
+      - blender
+      - shader
+      - glsl
+      - webgl
+      - three.js
+      - manim
+      - animation
+      - render
+      - rendering
+      - multimodal
+      - multi-modal
+      - vlm
+      - mllm
+      - graphic
+      - graphics
+      - layout
+      - typography
+      - glyph
+      - scene
+      - sketch
+  github_min_stars: 50
+  github_max_per_query: 30
+  github_history_keep: 90
+  github_blocklist:
+    - "microsoft/playwright"
+    - "puppeteer/puppeteer"
+    - "mrdoob/three.js"
+    - "matplotlib/matplotlib"
+    - "ManimCommunity/manim"
+    - "3b1b/manim"
+    - "Dustewart/houdini-indie-20"
+    - "kgomez4734/sidefx-houdini-20-5"
+    - "pedro-grigoriev1705/sidefx-houdini-indie-20-5"
+    - "tiwariphilip52/sidefx-houdini-education"
+    - "foxsolutions479/isadora"
+    - "clientcool/cycling-74-max"
+    - "hendrawalker/mevislab"
+    - "retejs/rete"
+    - "alicevision/Meshroom"
+    - "RaspberryPiFoundation/blockly"
+    - "samuelmtimbo/unit"
+    - "DouyinFE/semi-design"
+    - "elysia395/dsh-wallpaper-engine"
+    - "initialcommit-com/git-sim"
+    - "ianarawjo/ChainForge"
+
+# 打分权重：命中 strong / medium / weak 关键词时累加
+weights:
+  strong: {title: 6.0, abstract: 3.0}
+  medium: {title: 3.0, abstract: 1.5}
+  weak:   {title: 1.0, abstract: 0.5}
+
+# 命中即丢弃：排除只是顺带提到 code/svg/html 但完全离题的工作
+negative:
+  - "medical image segmentation"
+  - "remote sensing classification"
+  - "click-through rate"
+  - "recommender system"
+  - "verilog generation"
+  - "rtl generation"
+  - "smart contract"
+  - "vulnerability detection"
+  - "sql injection"
+  - "malware detection"
+  - "network intrusion"
+  - "wireless communication"
+  - "channel coding"
+  - "error-correcting code"
+  - "ldpc code"
+  - "polar code"
+  - "polar coding"
+  - "turbo code"
+  - "protein design"
+  - "drug discovery"
+  - "molecular docking"
+  - "brain mri"
+  - "poisson process"
+  - "nonparametric intensity"
+
+categories:
+  # ── 1. 统一代码表征与全模态生成 ─────────────────────────────────────────────
+  - id: unified-code-gen
+    name: "Unified Code-as-Representation"
+    zh: "统一代码表征与全模态生成"
+    emoji: "🧩"
+    doc: "docs/unified-code-gen.md"
+    intro: >-
+      Coding 会统一一切：以 Qwen-SVG、OmniSyntax 为代表，不再只靠像素隐空间，
+      而是用纯代码作为跨视觉、语言、视频、音频与交互世界的统一可执行表征。
+    arxiv_queries:
+      - 'all:"qwen-svg" OR all:"omnisyntax" OR all:"pure code representation"'
+      - 'all:"code as a unified" OR all:"code as representation" AND (all:multimodal OR all:visual)'
+      - 'all:"visual code" AND (all:generation OR all:world OR all:multimodal OR all:unified)'
+      - 'all:"executable representation" AND (all:visual OR all:multimodal OR all:vision)'
+      - 'all:"code-native" AND (all:multimodal OR all:visual OR all:generation)'
+      - 'all:"renderable" AND all:code AND (all:multimodal OR all:vlm OR all:world)'
+    github_queries:
+      - '"Qwen-SVG" in:name,description,topics'
+      - '"visual coding" multimodal in:name,description,topics'
+      - '"code as representation" in:name,description,topics'
+      - '"generative visual code" in:name,description,topics'
+    classics:
+      - {id: "2612.15631", expect: "qwen-svg", note: "Qwen-SVG：用纯代码（扩展 SVG）统一视觉、语言与音频生成的里程碑"}
+      - {id: "2612.15424", expect: "omnisyntax", note: "OmniSyntax：提出将代码作为智能体的统一多模态表征，告别模态专属编码器"}
+    keywords:
+      strong:
+        - "qwen-svg"
+        - "omnisyntax"
+        - "pure code representation"
+        - "code as a unified"
+        - "code as representation"
+        - "code-native"
+        - "generative visual code"
+        - "visual coding"
+        - "visual code"
+      medium:
+        - "executable representation"
+        - "renderable code"
+        - "code-based generation"
+        - "unified multimodal representation"
+        - "world model"
+        - "codeimage"
+        - "codevideo"
+        - "codeaudio"
+      weak:
+        - "multimodal"
+        - "unified"
+        - "executable"
+
+  # ── 2. SVG 与矢量图形代码生成 ────────────────────────────────────────────────
+  - id: svg-vector
+    name: "SVG & Vector Graphics"
+    zh: "SVG 与矢量图形"
+    emoji: "✏️"
+    doc: "docs/svg-vector.md"
+    intro: >-
+      从图标、字体字形到复杂插画与动态矢量，用 LLM/VLM 直接生成、理解、编辑和反思
+      SVG 代码，结合渲染反馈（DPO/RL）形成闭环。
+    arxiv_queries:
+      - 'all:"text-to-svg" OR all:"image-to-svg" OR all:"svg generation"'
+      - 'all:"scalable vector graphics" AND (all:llm OR all:vlm OR all:mllm OR all:"language model")'
+      - 'all:starvector OR all:llm4svg OR all:omnisvg OR all:internsvg OR all:chat2svg'
+      - 'all:svgthinker OR all:introsvg OR all:svgen OR all:wildsvg OR all:vecglypher'
+      - 'all:"vector graphics" AND all:code AND (all:generation OR all:editing OR all:understanding)'
+    github_queries:
+      - '"text-to-svg" in:name,description,topics'
+      - 'OmniSVG OR StarVector OR InternSVG OR LLM4SVG in:name,description,topics'
+      - '"svg generation" llm OR vlm in:name,description,topics'
+      - '"vector graphics" llm in:name,description,topics'
+    classics:
+      - {id: "2312.11556", expect: "starvector", note: "StarVector (CVPR 2025)：将矢量化彻底转化为代码生成任务，并发布 SVG-Stack"}
+      - {id: "2411.16602", expect: "chat2svg", note: "Chat2SVG (CVPR 2025)：LLM 布局原语 + 扩散引导双阶段细化矢量图"}
+      - {id: "2412.11102", expect: "svgx", note: "LLM4SVG (CVPR 2025)：可学习语义 token 与 SVGX-SFT，让 LLM 懂复杂矢量"}
+      - {id: "2504.06263", expect: "omnisvg", note: "OmniSVG (NeurIPS 2025)：基于 Qwen2.5-VL 统一 T2SVG/I2SVG 与 MMSVG-2M"}
+      - {id: "2508.09168", expect: "svgen", note: "SVGen：引入 SVG-1M 与 CoT 标注，课程学习 + RL 提升可解释矢量生成"}
+      - {id: "2509.24299", expect: "svgthinker", note: "SVGThinker：CoT 推理驱动的指令对齐 Text-to-SVG 生成"}
+      - {id: "2510.11341", expect: "internsvg", note: "InternSVG (ICLR 2026)：统一静态、科技插图与动态 SVG 的理解/编辑/生成"}
+      - {id: "2602.21416", expect: "wildsvg", note: "WildSVG：面向真实噪声自然图像的鲁棒 SVG 提取与基准"}
+      - {id: "2602.21461", expect: "vecglypher", note: "VecGlypher：语言模型端到端生成可编辑矢量字体字形"}
+      - {id: "2603.09312", expect: "introsvg", note: "IntroSVG：基于渲染反馈的自省式 Generator-Critic + DPO 闭环"}
+    keywords:
+      strong:
+        - "text-to-svg"
+        - "image-to-svg"
+        - "svg generation"
+        - "svg code"
+        - "svg editing"
+        - "starvector"
+        - "omnisvg"
+        - "internsvg"
+        - "llm4svg"
+        - "chat2svg"
+        - "svgthinker"
+        - "introsvg"
+        - "svgen"
+        - "wildsvg"
+        - "vecglypher"
+        - "vector glyph"
+      medium:
+        - "scalable vector graphics"
+        - "vector graphics"
+        - "vectorization"
+        - "svg understanding"
+        - "rendering feedback"
+        - "bezier"
+      weak:
+        - "svg"
+        - "vector"
+        - "glyph"
+
+  # ── 3. UI、网页与前端视觉代码 ───────────────────────────────────────────────
+  - id: ui-web-code
+    name: "UI, Web & Frontend Code"
+    zh: "UI 与前端视觉代码"
+    emoji: "🌐"
+    doc: "docs/ui-web-code.md"
+    intro: >-
+      将截图、草图、设计稿转化为可执行 HTML/CSS/Tailwind/React 代码，并演进到
+      多轮局部修改、缺陷修复与可渲染的 GUI 世界模型。
+    arxiv_queries:
+      - 'all:design2code OR all:web2code OR all:websight OR all:screen2code OR all:sketch2code'
+      - 'all:"screenshot-to-code" OR all:"screenshot to code" OR all:"ui-to-code" OR all:"ui to code"'
+      - 'all:"webpage" AND all:"code generation" AND (all:vlm OR all:mllm OR all:multimodal)'
+      - 'all:"frontend" AND all:"code generation" AND (all:visual OR all:screenshot OR all:multimodal)'
+      - 'all:"html" AND all:"css" AND all:"screenshot" AND (all:vlm OR all:mllm OR all:llm)'
+      - 'all:"mt-web2code" OR all:"mobile world model" AND all:html'
+    github_queries:
+      - '"screenshot-to-code" in:name,description,topics'
+      - 'Design2Code OR Web2Code OR WebSight in:name,description,topics'
+      - '"ui-to-code" OR "image-to-html" in:name,description,topics'
+      - '"frontend" "code generation" vlm OR mllm in:name,description,topics'
+    classics:
+      - {id: "2403.03163", expect: "design2code", note: "Design2Code (NAACL 2025)：首个真实网页截图到 HTML/CSS 的评测基准"}
+      - {id: "2403.09029", expect: "websight", note: "WebSight：200 万合成 HTML-截图配对数据集，奠定 VLM 前端训练底座"}
+      - {id: "2406.20098", expect: "web2code", note: "Web2Code：大规模网页转代码数据集与多模态评测框架"}
+      - {id: "2608.03474", expect: "mt-web2code", note: "MT-Web2Code：把网页视觉编码推进到多轮局部重建与迭代修改"}
+    keywords:
+      strong:
+        - "design2code"
+        - "web2code"
+        - "mt-web2code"
+        - "websight"
+        - "screen2code"
+        - "sketch2code"
+        - "screenshot-to-code"
+        - "screenshot to code"
+        - "ui-to-code"
+        - "ui to code"
+        - "image-to-html"
+        - "webpage-to-code"
+        - "frontend code generation"
+      medium:
+        - "html/css"
+        - "html and css"
+        - "tailwind"
+        - "react code"
+        - "web screenshot"
+        - "ui screenshot"
+        - "visual ui"
+        - "mobile gui"
+      weak:
+        - "html"
+        - "css"
+        - "frontend"
+        - "webpage"
+
+  # ── 4. 图表、科学插图与 TikZ ────────────────────────────────────────────────
+  - id: chart-diagram
+    name: "Charts, Diagrams & TikZ"
+    zh: "图表、插图与 TikZ"
+    emoji: "📊"
+    doc: "docs/chart-diagram.md"
+    intro: >-
+      数据图表与学术插图的代码化合成与逆向：Chart-to-Code (matplotlib/plotly)、
+      Text/Sketch-to-TikZ、科学流程图与信息图的可执行代码生成。
+    arxiv_queries:
+      - 'all:chartmimic OR all:plot2code OR all:chart2code OR all:realchart2code'
+      - 'all:automatikz OR all:detikzify OR all:tikzero OR all:tikz'
+      - 'all:"chart-to-code" OR all:"chart to code" OR all:"plot-to-code" OR all:"diagram-to-code"'
+      - 'all:"scientific figure" AND all:code AND (all:llm OR all:vlm OR all:mllm)'
+      - 'all:"data visualization" AND all:"code generation" AND (all:vlm OR all:mllm OR all:multimodal)'
+    github_queries:
+      - 'ChartMimic OR Plot2Code OR Chart2Code in:name,description,topics'
+      - 'DeTikZify OR AutomaTikZ OR TikZero in:name,description,topics'
+      - '"chart-to-code" in:name,description,topics'
+      - 'tikz llm OR vlm in:name,description,topics'
+    classics:
+      - {id: "2310.00367", expect: "automatikz", note: "AutomaTikZ (ICLR 2024)：用 TikZ 合成科学矢量插图，发布 DaTikZ"}
+      - {id: "2405.07990", expect: "plot2code", note: "Plot2Code (NAACL 2025)：覆盖 matplotlib/plotly 的科学绘图代码基准"}
+      - {id: "2405.15306", expect: "detikzify", note: "DeTikZify (NeurIPS 2024)：草图与科研图转可编辑 TikZ，引入 MCTS 细化"}
+      - {id: "2406.09961", expect: "chartmimic", note: "ChartMimic (ICLR 2025)：4,800 三元组评测 LMM 图表转代码跨模态推理"}
+      - {id: "2510.17932", expect: "chart", note: "Chart2Code：层级化图表复现、编辑与长表可视化生成基准"}
+    keywords:
+      strong:
+        - "chartmimic"
+        - "plot2code"
+        - "chart2code"
+        - "realchart2code"
+        - "chart-to-code"
+        - "chart to code"
+        - "plot-to-code"
+        - "automatikz"
+        - "detikzify"
+        - "tikzero"
+        - "tikz"
+        - "diagram-to-code"
+      medium:
+        - "matplotlib"
+        - "plotly"
+        - "vega-lite"
+        - "scientific figure"
+        - "scientific diagram"
+        - "graphics program"
+        - "mermaid"
+        - "chart editing"
+      weak:
+        - "chart"
+        - "plot"
+        - "diagram"
+        - "visualization"
+
+  # ── 5. 3D、CAD、着色器与场景代码 ────────────────────────────────────────────
+  - id: 3d-cad-scene
+    name: "3D, CAD, Shader & Scene Code"
+    zh: "3D / CAD / 着色器与场景代码"
+    emoji: "🧊"
+    doc: "docs/3d-cad-scene.md"
+    intro: >-
+      三维世界同样可以被代码统一：参数化 CAD (CadQuery/OpenSCAD)、Blender Python、
+      SceneScript 结构化场景语言、Three.js/WebGL/GLSL 着色器与可物理交互的 3D 世界。
+    arxiv_queries:
+      - 'all:text2cad OR all:blenderllm OR all:ll3m OR all:"cad-gpt" OR all:scenescript'
+      - 'all:"cad code" OR all:"cadquery" OR all:"openscad" OR all:"code-any-shape" OR all:"3d coding"'
+      - 'all:"blender" AND all:python AND (all:llm OR all:vlm OR all:agent)'
+      - 'all:"glsl" OR all:"shader" AND all:"code generation" AND (all:llm OR all:vlm)'
+      - 'all:"three.js" OR all:"webgl" AND (all:llm OR all:vlm OR all:benchmark OR all:world)'
+      - 'all:"worldcoder-bench" OR all:"procedural 3d" AND (all:llm OR all:vlm OR all:code)'
+    github_queries:
+      - 'BlenderLLM OR Text2CAD OR CAD-GPT OR SceneScript in:name,description,topics'
+      - '"code-any-shape" OR "cad code" in:name,description,topics'
+      - '"procedural 3d" llm OR vlm in:name,description,topics'
+      - 'shader glsl llm in:name,description,topics'
+    classics:
+      - {id: "2403.13064", expect: "scenescript", note: "SceneScript (Meta)：用自回归结构化语言命令直接重建完整 3D 室内场景"}
+      - {id: "2409.17106", expect: "text2cad", note: "Text2CAD (NeurIPS 2024 Spotlight)：从文本描述端到端生成参数化 CAD 序列"}
+      - {id: "2410.05340", expect: "cad code", note: "CADCodeVerify (ICLR 2025)：VLM 自动生成验证问题迭代修复 3D CAD 代码"}
+      - {id: "2412.14203", expect: "blenderllm", note: "BlenderLLM：自改进训练 LLM 生成 Blender CAD 脚本，含 BlendNet/CADBench"}
+      - {id: "2412.19663", expect: "cad-gpt", note: "CAD-GPT (AAAI 2025)：空间推理增强 MLLM 合成 CAD 建模序列"}
+      - {id: "2508.08228", expect: "ll3m", note: "LL3M：多智能体 + BlenderRAG 编写可读可编辑的 Blender 3D 代码"}
+      - {id: "2606.01869", expect: "worldcoder-bench", note: "WorldCoder-Bench：评测 Three.js/WebGL 浏览器原生 3D 物理世界代码合成"}
+    keywords:
+      strong:
+        - "text2cad"
+        - "blenderllm"
+        - "ll3m"
+        - "cad-gpt"
+        - "scenescript"
+        - "cadquery"
+        - "openscad"
+        - "cad code"
+        - "worldcoder-bench"
+        - "3d coding"
+        - "code any shape"
+        - "glsl shader"
+        - "shader generation"
+      medium:
+        - "procedural 3d"
+        - "blender python"
+        - "three.js"
+        - "webgl"
+        - "parametric cad"
+        - "3d scene synthesis"
+        - "usd"
+        - "geometry nodes"
+      weak:
+        - "blender"
+        - "cad"
+        - "shader"
+        - "3d"
+
+  # ── 6. 动画编程与代码驱动视觉推理 ───────────────────────────────────────────
+  - id: motion-visual-reasoning
+    name: "Animation & Code-Driven Reasoning"
+    zh: "动画编程与代码驱动视觉推理"
+    emoji: "🎬"
+    doc: "docs/motion-visual-reasoning.md"
+    intro: >-
+      两条合流的支线：一方面让模型写 Manim/CSS/Motion 代码生成可控教育与动态视频；
+      另一方面用 Python 执行、画草稿（Visual Sketchpad）和工具调用完成忠实的视觉推理。
+    arxiv_queries:
+      - 'all:manimcode OR all:manimator OR all:manimagent OR all:llm2manim OR all:manim'
+      - 'all:vipergpt OR all:visprog OR all:"visual sketchpad" OR all:"codev"'
+      - 'all:"solve vision with code" OR all:"code-as-thought" OR all:"visual programming"'
+      - 'all:"code interpreter" AND all:"visual reasoning" AND (all:vlm OR all:mllm)'
+      - 'all:"motion graphics" AND all:code AND (all:llm OR all:vlm)'
+    github_queries:
+      - 'ManimCode OR Manimator OR ManimAgent OR LLM2Manim in:name,description,topics'
+      - 'ViperGPT OR VisProg OR "Visual Sketchpad" in:name,description,topics'
+      - '"visual programming" "vlm" in:name,description,topics'
+      - '"manim" llm OR agent in:name,description,topics'
+    classics:
+      - {id: "2211.11559", expect: "visual programming", note: "VisProg：无需训练的组合式视觉编程奠基工作"}
+      - {id: "2303.08128", expect: "vipergpt", note: "ViperGPT：将复杂视觉查询转化为可解释的 Python 视觉模块调用"}
+      - {id: "2406.09403", expect: "visual sketchpad", note: "Visual Sketchpad (NeurIPS 2024)：用代码绘制辅助线和掩码作为视觉 CoT"}
+      - {id: "2507.14306", expect: "manimator", note: "Manimator：将论文与数学概念转化为结构化场景与可执行 Manim 代码"}
+      - {id: "2511.19661", expect: "codev", note: "CodeV (CVPR 2026)：通过代码解释器接口与工具感知策略优化实现忠实视觉推理"}
+      - {id: "2611.08294", expect: "manimcode", note: "ManimCode：结合渲染视觉自纠错的 4B 教育动画代码生成模型"}
+    keywords:
+      strong:
+        - "manimcode"
+        - "manimator"
+        - "manimagent"
+        - "llm2manim"
+        - "vipergpt"
+        - "visprog"
+        - "visual programming"
+        - "visual sketchpad"
+        - "solve vision with code"
+        - "code-as-thought"
+        - "codev"
+        - "code with images"
+      medium:
+        - "manim"
+        - "motion graphics"
+        - "visual chain of thought"
+        - "code interpreter"
+        - "coding agent"
+        - "educational animation"
+        - "visual self-correction"
+      weak:
+        - "animation"
+        - "visual reasoning"
+        - "sketchpad"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# GitHub 种子仓库：长期跟踪，不受搜索排名影响。
+# 脚本会用 /repos/{full_name} 校验，失效的自动跳过并在日志里提示。
+# ─────────────────────────────────────────────────────────────────────────────
+github_seed:
+  - {full_name: "QwenLM/Qwen-SVG", category: unified-code-gen}
+  - {full_name: "OmniSVG/OmniSVG", category: svg-vector}
+  - {full_name: "joanrod/star-vector", category: svg-vector}
+  - {full_name: "hmwang2002/InternSVG", category: svg-vector}
+  - {full_name: "ximinng/LLM4SVG", category: svg-vector}
+  - {full_name: "NoviScl/Design2Code", category: ui-web-code}
+  - {full_name: "abi/screenshot-to-code", category: ui-web-code}
+  - {full_name: "ChartMimic/ChartMimic", category: chart-diagram}
+  - {full_name: "potamides/DeTikZify", category: chart-diagram}
+  - {full_name: "FreedomIntelligence/BlenderLLM", category: 3d-cad-scene}
+  - {full_name: "dyfcalid/code-any-shape", category: 3d-cad-scene}
+  - {full_name: "facebookresearch/scenescript", category: 3d-cad-scene}
+  - {full_name: "SadilKhan/Text2CAD", category: 3d-cad-scene}
+  - {full_name: "cvlab-columbia/viper", category: motion-visual-reasoning}
+  - {full_name: "allenai/visprog", category: motion-visual-reasoning}
+  - {full_name: "Yushi-Hu/VisualSketchpad", category: motion-visual-reasoning}

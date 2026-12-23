@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-23T07:25:21Z",
+  "papers_total": 193,
+  "papers_in_docs": 193,
+  "papers_new_7d": 5,
+  "papers_last_30d": 36,
+  "repos_total": 121,
+  "repos_stars_total": 173391,
+  "categories": {
+    "unified-code-gen": {
+      "name": "Unified Code-as-Representation",
+      "papers": 32,
+      "papers_last_30d": 9,
+      "papers_new_7d": 1,
+      "rows_in_doc": 32
+    },
+    "svg-vector": {
+      "name": "SVG & Vector Graphics",
+      "papers": 38,
+      "papers_last_30d": 7,
+      "papers_new_7d": 1,
+      "rows_in_doc": 38
+    },
+    "ui-web-code": {
+      "name": "UI, Web & Frontend Code",
+      "papers": 20,
+      "papers_last_30d": 3,
+      "papers_new_7d": 1,
+      "rows_in_doc": 20
+    },
+    "chart-diagram": {
+      "name": "Charts, Diagrams & TikZ",
+      "papers": 34,
+      "papers_last_30d": 2,
+      "papers_new_7d": 0,
+      "rows_in_doc": 34
+    },
+    "3d-cad-scene": {
+      "name": "3D, CAD, Shader & Scene Code",
+      "papers": 49,
+      "papers_last_30d": 11,
+      "papers_new_7d": 1,
+      "rows_in_doc": 49
+    },
+    "motion-visual-reasoning": {
+      "name": "Animation & Code-Driven Reasoning",
+      "papers": 20,
+      "papers_last_30d": 4,
+      "papers_new_7d": 1,
+      "rows_in_doc": 20
+    }
+  }
+}
