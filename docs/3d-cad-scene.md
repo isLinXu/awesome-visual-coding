@@ -41,6 +41,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-23 | **Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation** | Qinfeng Xiao, Chenhan Jiang et al. | Frontier MLLMs excel at structured mechanical CAD modeling… | [📄 2612.39734](https://arxiv.org/abs/2612.39734) `cs.CV` |
 | 2026-12-21 | **PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization** | Zhijing Yang, Jiahan Chen et al. | Large language models have enabled Text-to-CAD systems that generate editable parametric models… | [📄 2612.35089](https://arxiv.org/abs/2612.35089) `cs.CV` |
 | 2026-12-15 | **DraftForge: Dimensioned Engineering Drawings to CadQuery** | Siddhartha Datta | Mechanical parts are still often specified by 2D engineering drawings… | [📄 2612.23643](https://arxiv.org/abs/2612.23643) `cs.AI` |
 | 2026-12-10 | **3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications** | Junwei He, Hongbo Ma et al. | Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats… | [📄 2612.17181](https://arxiv.org/abs/2612.17181) `cs.GR` [💻](https://github.com/Halley-Lab/Awesome-3D-Coding) |

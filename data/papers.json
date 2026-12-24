@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:21:48Z",
+  "updated": "2026-12-24T08:08:04Z",
   "papers": {
     "2612.30448": {
       "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
@@ -2123,6 +2123,28 @@
       "score": 6.0,
       "primary_category": "cs.CL",
       "first_seen": "2026-03-15"
+    },
+    "2612.39129": {
+      "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39129",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 9.0,
+      "primary_category": "cs.AI",
+      "first_seen": "2026-12-23"
+    },
+    "2612.39734": {
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39734",
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "score": 6.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-23"
     }
   }
 }
