@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:08:04Z",
+  "updated": "2026-12-25T08:19:53Z",
   "papers": {
     "2612.30448": {
       "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
@@ -2145,6 +2145,17 @@
       "score": 6.0,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-23"
+    },
+    "2612.40242": {
+      "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40242",
+      "categories": [
+        "svg-vector"
+      ],
+      "score": 16.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-24"
     }
   }
 }

@@ -22,9 +22,9 @@
 
 | 收录论文 | 近 7 天新论文 | 跟踪仓库 | 累计 star |
 | --: | --: | --: | --: |
-| <!--STATS:papers-->195<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+7<!--/STATS:papers_new--> | <!--STATS:repos-->121<!--/STATS:repos--> 个 | <!--STATS:stars-->174,118<!--/STATS:stars--> |
+| <!--STATS:papers-->196<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+6<!--/STATS:papers_new--> | <!--STATS:repos-->121<!--/STATS:repos--> 个 | <!--STATS:stars-->174,654<!--/STATS:stars--> |
 
-> 最后自动更新：<!--STATS:updated-->2026-12-24<!--/STATS:updated-->
+> 最后自动更新：<!--STATS:updated-->2026-12-25<!--/STATS:updated-->
 
 🔗 **姊妹仓库与相关项目：**
 [awesome-native-multimodal-models](https://github.com/isLinXu/awesome-native-multimodal-models) ·
@@ -63,7 +63,7 @@
 | 赛道 | 一句话 | 文档 | 必读 | 文档内条目 |
 | :-- | :-- | :-- | --: | --: |
 | 🧩 **Unified Code-as-Representation** | 纯代码统一视觉、语言、视频、音频与世界模型 | [unified-code-gen.md](docs/unified-code-gen.md) | 2 | <!--STATS:cat_unified-code-gen-->33<!--/STATS:cat_unified-code-gen--> 篇 |
-| ✏️ **SVG & Vector Graphics** | 矢量图形与字体的生成、理解、编辑与渲染闭环 | [svg-vector.md](docs/svg-vector.md) | 10 | <!--STATS:cat_svg-vector-->38<!--/STATS:cat_svg-vector--> 篇 |
+| ✏️ **SVG & Vector Graphics** | 矢量图形与字体的生成、理解、编辑与渲染闭环 | [svg-vector.md](docs/svg-vector.md) | 10 | <!--STATS:cat_svg-vector-->39<!--/STATS:cat_svg-vector--> 篇 |
 | 🌐 **UI, Web & Frontend Code** | 截图/草图到 HTML/CSS/React 与 GUI 代码世界模型 | [ui-web-code.md](docs/ui-web-code.md) | 4 | <!--STATS:cat_ui-web-code-->20<!--/STATS:cat_ui-web-code--> 篇 |
 | 📊 **Charts, Diagrams & TikZ** | 图表复现、科学插图与 TikZ 程序化合成 | [chart-diagram.md](docs/chart-diagram.md) | 5 | <!--STATS:cat_chart-diagram-->34<!--/STATS:cat_chart-diagram--> 篇 |
 | 🧊 **3D, CAD, Shader & Scene Code** | 参数化 CAD、Blender Python、SceneScript 与 Three.js | [3d-cad-scene.md](docs/3d-cad-scene.md) | 7 | <!--STATS:cat_3d-cad-scene-->50<!--/STATS:cat_3d-cad-scene--> 篇 |
