@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T08:23:00Z",
+  "generated_at": "2026-12-26T08:01:13Z",
   "papers_total": 196,
   "papers_in_docs": 196,
-  "papers_new_7d": 6,
-  "papers_last_30d": 36,
+  "papers_new_7d": 4,
+  "papers_last_30d": 35,
   "repos_total": 121,
-  "repos_stars_total": 174654,
+  "repos_stars_total": 175108,
   "categories": {
     "unified-code-gen": {
       "name": "Unified Code-as-Representation",
       "papers": 33,
       "papers_last_30d": 10,
-      "papers_new_7d": 2,
+      "papers_new_7d": 1,
       "rows_in_doc": 33
     },
     "svg-vector": {
@@ -25,7 +25,7 @@
       "name": "UI, Web & Frontend Code",
       "papers": 20,
       "papers_last_30d": 2,
-      "papers_new_7d": 1,
+      "papers_new_7d": 0,
       "rows_in_doc": 20
     },
     "chart-diagram": {
@@ -45,7 +45,7 @@
     "motion-visual-reasoning": {
       "name": "Animation & Code-Driven Reasoning",
       "papers": 20,
-      "papers_last_30d": 4,
+      "papers_last_30d": 3,
       "papers_new_7d": 0,
       "rows_in_doc": 20
     }
