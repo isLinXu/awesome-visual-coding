@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T08:01:20Z",
+  "generated_at": "2026-12-28T09:03:27Z",
   "papers_total": 196,
   "papers_in_docs": 196,
   "papers_new_7d": 4,
-  "papers_last_30d": 34,
+  "papers_last_30d": 32,
   "repos_total": 122,
-  "repos_stars_total": 175697,
+  "repos_stars_total": 176338,
   "categories": {
     "unified-code-gen": {
       "name": "Unified Code-as-Representation",
       "papers": 33,
-      "papers_last_30d": 9,
+      "papers_last_30d": 8,
       "papers_new_7d": 1,
       "rows_in_doc": 33
     },
@@ -38,7 +38,7 @@
     "3d-cad-scene": {
       "name": "3D, CAD, Shader & Scene Code",
       "papers": 50,
-      "papers_last_30d": 12,
+      "papers_last_30d": 11,
       "papers_new_7d": 2,
       "rows_in_doc": 50
     },
