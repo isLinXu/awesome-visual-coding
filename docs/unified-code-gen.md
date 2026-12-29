@@ -46,6 +46,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-28 | **Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference** | Tianyi Xiong, Chenxi Liu et al. | Reward models are essential for evaluating and aligning visual generative models… | [📄 2612.45136](https://arxiv.org/abs/2612.45136) `cs.CV` |
 | 2026-12-23 | **Visual Coding: From Human Intent to Executable Visual Artifacts** | Yuzhu Wang, Tianfei Ren et al. | Visual coding translates human intent into visual artifacts by generating, editing… | [📄 2612.39129](https://arxiv.org/abs/2612.39129) `cs.AI` |
 | 2026-12-18 | **PITA: Unified Multimodal Flow Modeling in Raw Pixel Space** | Yi Zhang, Run Luo et al. | Unified continuous multimodal flows model images and text inside a single flow-matching Transfo… | [📄 2612.30448](https://arxiv.org/abs/2612.30448) [💻](https://github.com/yizhangagi/PITA) 🤗 |
 | 2026-12-12 | **CoTAG: Post-Training Visual Autoregressive Models in Native Code Space** | Chao Tang, Ye Tian et al. | Post-training an autoregressive (AR) image generator with reinforcement learning currently requ… | [📄 2612.20154](https://arxiv.org/abs/2612.20154) `cs.CV` |

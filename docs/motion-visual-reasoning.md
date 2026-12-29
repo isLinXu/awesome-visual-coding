@@ -39,6 +39,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-28 | **CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects** | Yuxuan Zhang, Dongxia Liu et al. | Visual effects (VFX) integrate synthetic events into filmed or generated scenes… | [📄 2612.44984](https://arxiv.org/abs/2612.44984) `cs.CV` |
 | 2026-12-17 | **Generative Verification of Evolving Code States for Early Feedback and RL Rewards** | Zihan Ma, Taolin Zhang et al. | Code generation in competitive programming and repository-level engineering is a sequence of de… | [📄 2612.29253](https://arxiv.org/abs/2612.29253) [💻](https://github.com/mazihan880/CodeVerifier) 🤗 |
 | 2026-12-07 | **RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation** | Ziyao Zeng, Xinlei Yu et al. | Robots can learn manipulation in simulation, but articulated assets suitable for robotic intera… | [📄 2612.10470](https://arxiv.org/abs/2612.10470) `cs.RO` |
 | 2026-12-04 | **CodeV: Taming Video Generation via Agentic Coding** | Longbin Ji, Wenxue Li et al. | Recent advances in video generation are shifting the paradigm from coarse-grained synthesis tow… | [📄 2612.07890](https://arxiv.org/abs/2612.07890) `cs.CV` |

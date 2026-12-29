@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T09:03:27Z",
-  "papers_total": 196,
-  "papers_in_docs": 196,
-  "papers_new_7d": 4,
+  "generated_at": "2026-12-29T09:00:26Z",
+  "papers_total": 198,
+  "papers_in_docs": 198,
+  "papers_new_7d": 5,
   "papers_last_30d": 32,
-  "repos_total": 122,
-  "repos_stars_total": 176338,
+  "repos_total": 123,
+  "repos_stars_total": 176902,
   "categories": {
     "unified-code-gen": {
       "name": "Unified Code-as-Representation",
-      "papers": 33,
-      "papers_last_30d": 8,
-      "papers_new_7d": 1,
-      "rows_in_doc": 33
+      "papers": 34,
+      "papers_last_30d": 9,
+      "papers_new_7d": 2,
+      "rows_in_doc": 34
     },
     "svg-vector": {
       "name": "SVG & Vector Graphics",
@@ -38,16 +38,16 @@
     "3d-cad-scene": {
       "name": "3D, CAD, Shader & Scene Code",
       "papers": 50,
-      "papers_last_30d": 11,
-      "papers_new_7d": 2,
+      "papers_last_30d": 9,
+      "papers_new_7d": 1,
       "rows_in_doc": 50
     },
     "motion-visual-reasoning": {
       "name": "Animation & Code-Driven Reasoning",
-      "papers": 20,
-      "papers_last_30d": 3,
-      "papers_new_7d": 0,
-      "rows_in_doc": 20
+      "papers": 21,
+      "papers_last_30d": 4,
+      "papers_new_7d": 1,
+      "rows_in_doc": 21
     }
   }
 }

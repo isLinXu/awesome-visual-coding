@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:00:22Z",
+  "updated": "2026-12-29T08:57:24Z",
   "papers": {
     "2612.30448": {
       "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
@@ -2156,6 +2156,28 @@
       "score": 16.5,
       "primary_category": "cs.CV",
       "first_seen": "2026-12-24"
+    },
+    "2612.45136": {
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45136",
+      "categories": [
+        "unified-code-gen"
+      ],
+      "score": 7.5,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
+    },
+    "2612.44984": {
+      "title": "CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44984",
+      "categories": [
+        "motion-visual-reasoning"
+      ],
+      "score": 8.0,
+      "primary_category": "cs.CV",
+      "first_seen": "2026-12-28"
     }
   }
 }
