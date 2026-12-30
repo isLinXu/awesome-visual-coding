@@ -22,9 +22,9 @@
 
 | 收录论文 | 近 7 天新论文 | 跟踪仓库 | 累计 star |
 | --: | --: | --: | --: |
-| <!--STATS:papers-->198<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+5<!--/STATS:papers_new--> | <!--STATS:repos-->123<!--/STATS:repos--> 个 | <!--STATS:stars-->176,902<!--/STATS:stars--> |
+| <!--STATS:papers-->198<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+5<!--/STATS:papers_new--> | <!--STATS:repos-->124<!--/STATS:repos--> 个 | <!--STATS:stars-->177,373<!--/STATS:stars--> |
 
-> 最后自动更新：<!--STATS:updated-->2026-12-29<!--/STATS:updated-->
+> 最后自动更新：<!--STATS:updated-->2026-12-30<!--/STATS:updated-->
 
 🔗 **姊妹仓库与相关项目：**
 [awesome-native-multimodal-models](https://github.com/isLinXu/awesome-native-multimodal-models) ·

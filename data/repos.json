@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T09:00:26Z",
+  "updated": "2026-12-30T08:52:23Z",
   "repos": {
     "QwenLM/Qwen-SVG": {
       "full_name": "QwenLM/Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "description": "",
-      "stars": 3957,
-      "forks": 197,
+      "stars": 3966,
+      "forks": 198,
       "language": "",
       "topics": [],
       "pushed_at": "2026-12-11",
@@ -16,7 +16,7 @@
         "unified-code-gen"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -45,18 +45,22 @@
         {
           "date": "2026-12-29",
           "stars": 3957
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3966
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 111,
       "delta_30d": null,
-      "velocity": 188.43,
+      "velocity": 180.27,
       "is_new": true
     },
     "OmniSVG/OmniSVG": {
       "full_name": "OmniSVG/OmniSVG",
       "url": "https://github.com/OmniSVG/OmniSVG",
       "description": "[NeurIPS 2025] OmniSVG is the first family of end-to-end multimodal SVG generators that leverage pre-trained Vision-Language Models (VLMs), capable of generating complex and detailed SVGs, from simple icons to intricate anime characters.",
-      "stars": 2703,
+      "stars": 2704,
       "forks": 114,
       "language": "Python",
       "topics": [],
@@ -67,7 +71,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -96,9 +100,13 @@
         {
           "date": "2026-12-29",
           "stars": 2703
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2704
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 5,
       "delta_30d": null,
       "velocity": 4.28,
       "is_new": false
@@ -123,7 +131,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -152,11 +160,15 @@
         {
           "date": "2026-12-29",
           "stars": 4675
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4675
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -2,
       "delta_30d": null,
-      "velocity": 4.2,
+      "velocity": 4.19,
       "is_new": false
     },
     "hmwang2002/InternSVG": {
@@ -174,7 +186,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -203,9 +215,13 @@
         {
           "date": "2026-12-29",
           "stars": 131
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 131
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.3,
       "is_new": false
@@ -234,7 +250,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -263,9 +279,13 @@
         {
           "date": "2026-12-29",
           "stars": 678
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 678
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.91,
       "is_new": false
@@ -285,7 +305,7 @@
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -314,9 +334,13 @@
         {
           "date": "2026-12-29",
           "stars": 608
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 608
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.52,
       "is_new": false
@@ -325,8 +349,8 @@
       "full_name": "abi/screenshot-to-code",
       "url": "https://github.com/abi/screenshot-to-code",
       "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
-      "stars": 81971,
-      "forks": 10006,
+      "stars": 81966,
+      "forks": 10007,
       "language": "Python",
       "topics": [],
       "pushed_at": "2026-11-15",
@@ -336,7 +360,7 @@
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -365,11 +389,15 @@
         {
           "date": "2026-12-29",
           "stars": 81971
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 81966
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 60,
       "delta_30d": null,
-      "velocity": 71.84,
+      "velocity": 71.77,
       "is_new": false
     },
     "ChartMimic/ChartMimic": {
@@ -391,7 +419,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -420,9 +448,13 @@
         {
           "date": "2026-12-29",
           "stars": 136
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 136
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.15,
       "is_new": false
@@ -456,7 +488,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -485,9 +517,13 @@
         {
           "date": "2026-12-29",
           "stars": 1836
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1836
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -1,
       "delta_30d": null,
       "velocity": 1.63,
       "is_new": false
@@ -515,7 +551,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -544,9 +580,13 @@
         {
           "date": "2026-12-29",
           "stars": 338
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 338
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 0.45,
       "is_new": false
@@ -555,7 +595,7 @@
       "full_name": "dyfcalid/code-any-shape",
       "url": "https://github.com/dyfcalid/code-any-shape",
       "description": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass. ",
-      "stars": 310,
+      "stars": 316,
       "forks": 18,
       "language": "Python",
       "topics": [
@@ -579,7 +619,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -608,11 +648,15 @@
         {
           "date": "2026-12-29",
           "stars": 310
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 316
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 39,
       "delta_30d": null,
-      "velocity": 14.09,
+      "velocity": 13.74,
       "is_new": true
     },
     "facebookresearch/scenescript": {
@@ -630,7 +674,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -659,9 +703,13 @@
         {
           "date": "2026-12-29",
           "stars": 402
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 402
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.48,
       "is_new": false
@@ -670,7 +718,7 @@
       "full_name": "SadilKhan/Text2CAD",
       "url": "https://github.com/SadilKhan/Text2CAD",
       "description": "[NeurIPS'24 Spotlight] Text2CAD: Generating Sequential CAD Designs from Beginner-to-Expert Level Text Prompts",
-      "stars": 511,
+      "stars": 512,
       "forks": 83,
       "language": "Python",
       "topics": [
@@ -695,7 +743,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -724,9 +772,13 @@
         {
           "date": "2026-12-29",
           "stars": 511
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 512
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 0.61,
       "is_new": false
@@ -746,7 +798,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -775,11 +827,15 @@
         {
           "date": "2026-12-29",
           "stars": 1712
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1712
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -2,
       "delta_30d": null,
-      "velocity": 1.24,
+      "velocity": 1.23,
       "is_new": false
     },
     "allenai/visprog": {
@@ -797,7 +853,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -826,9 +882,13 @@
         {
           "date": "2026-12-29",
           "stars": 780
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 780
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.57,
       "is_new": false
@@ -848,7 +908,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -877,9 +937,13 @@
         {
           "date": "2026-12-29",
           "stars": 297
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 297
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.32,
       "is_new": false
@@ -899,7 +963,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -928,18 +992,22 @@
         {
           "date": "2026-12-29",
           "stars": 207
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 207
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 3.76,
+      "velocity": 3.7,
       "is_new": true
     },
     "seeb4coding/SVG-ORA-Studio": {
       "full_name": "seeb4coding/SVG-ORA-Studio",
       "url": "https://github.com/seeb4coding/SVG-ORA-Studio",
       "description": "SVG ORA Studio is a free and open-source AI-powered vector design platform that transforms text or images into clean, editable SVG graphics. It features AI-driven generation, a built-in canvas editor, layer controls, and real-time vector refinement—all directly in your browser.",
-      "stars": 109,
+      "stars": 110,
       "forks": 13,
       "language": "TypeScript",
       "topics": [
@@ -971,7 +1039,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1000,9 +1068,13 @@
         {
           "date": "2026-12-29",
           "stars": 109
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 110
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.28,
       "is_new": false
@@ -1028,7 +1100,7 @@
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1057,9 +1129,13 @@
         {
           "date": "2026-12-29",
           "stars": 130
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 130
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.03,
       "is_new": false
@@ -1072,14 +1148,14 @@
       "forks": 11,
       "language": "HTML",
       "topics": [],
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-29",
       "created_at": "2025-06-02",
       "archived": false,
       "categories": [
         "svg-vector"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1108,9 +1184,13 @@
         {
           "date": "2026-12-29",
           "stars": 94
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 94
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.16,
       "is_new": false
@@ -1119,7 +1199,7 @@
       "full_name": "oil-oil/draw-ui",
       "url": "https://github.com/oil-oil/draw-ui",
       "description": "UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。",
-      "stars": 582,
+      "stars": 583,
       "forks": 85,
       "language": "Python",
       "topics": [
@@ -1150,7 +1230,7 @@
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1179,11 +1259,15 @@
         {
           "date": "2026-12-29",
           "stars": 582
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 583
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
-      "velocity": 2.34,
+      "velocity": 2.33,
       "is_new": false
     },
     "ammarkassabli/ai-site-cloner": {
@@ -1207,14 +1291,14 @@
         "web-cloning",
         "website-cloner"
       ],
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-30",
       "created_at": "2026-11-30",
       "archived": false,
       "categories": [
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1243,19 +1327,23 @@
         {
           "date": "2026-12-29",
           "stars": 121
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 121
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 4.17,
+      "velocity": 4.03,
       "is_new": true
     },
     "Mahanaicoach/ai-site-cloner": {
       "full_name": "Mahanaicoach/ai-site-cloner",
       "url": "https://github.com/Mahanaicoach/ai-site-cloner",
       "description": "Clone any website into a pixel-accurate Next.js app with AI — Playwright-measured extraction (no eyeballing), spec-gated parallel builder agents, and scored pixel-diff QA at phone/tablet/desktop. Works with Claude Code, Cursor, Copilot + 9 more.",
-      "stars": 84,
-      "forks": 18,
+      "stars": 85,
+      "forks": 19,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -1278,7 +1366,7 @@
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1307,9 +1395,13 @@
         {
           "date": "2026-12-29",
           "stars": 84
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 85
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 0.52,
       "is_new": false
@@ -1373,9 +1465,9 @@
           "stars": 119
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 41,
       "delta_30d": null,
-      "velocity": 2.59,
+      "velocity": 2.53,
       "is_new": true
     },
     "mostafasadeghi97/design2code": {
@@ -1424,7 +1516,7 @@
           "stars": 693
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.61,
       "is_new": false
@@ -1455,7 +1547,7 @@
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1484,9 +1576,13 @@
         {
           "date": "2026-12-29",
           "stars": 375
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 375
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 1.51,
       "is_new": false
@@ -1521,7 +1617,7 @@
         "ui-web-code"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1550,18 +1646,22 @@
         {
           "date": "2026-12-29",
           "stars": 119
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 119
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 0.83,
+      "velocity": 0.82,
       "is_new": false
     },
     "varkor/quiver": {
       "full_name": "varkor/quiver",
       "url": "https://github.com/varkor/quiver",
       "description": "A modern commutative diagram editor for the web.",
-      "stars": 3644,
+      "stars": 3643,
       "forks": 125,
       "language": "JavaScript",
       "topics": [
@@ -1585,7 +1685,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1614,9 +1714,13 @@
         {
           "date": "2026-12-29",
           "stars": 3644
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3643
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -4,
       "delta_30d": null,
       "velocity": 1.25,
       "is_new": false
@@ -1642,7 +1746,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1671,9 +1775,13 @@
         {
           "date": "2026-12-29",
           "stars": 1830
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1830
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.51,
       "is_new": false
@@ -1682,7 +1790,7 @@
       "full_name": "kevinraymond/florilegium",
       "url": "https://github.com/kevinraymond/florilegium",
       "description": "Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.",
-      "stars": 1776,
+      "stars": 1778,
       "forks": 59,
       "language": "TeX",
       "topics": [
@@ -1706,7 +1814,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1735,11 +1843,15 @@
         {
           "date": "2026-12-29",
           "stars": 1776
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1778
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 45,
       "delta_30d": null,
-      "velocity": 29.6,
+      "velocity": 29.15,
       "is_new": true
     },
     "MartinThoma/LaTeX-examples": {
@@ -1764,7 +1876,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1793,9 +1905,13 @@
         {
           "date": "2026-12-29",
           "stars": 1692
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1692
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -3,
       "delta_30d": null,
       "velocity": 0.32,
       "is_new": false
@@ -1823,7 +1939,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1852,9 +1968,13 @@
         {
           "date": "2026-12-29",
           "stars": 1383
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1383
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.49,
       "is_new": false
@@ -1877,7 +1997,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1906,9 +2026,13 @@
         {
           "date": "2026-12-29",
           "stars": 741
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 741
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.16,
       "is_new": false
@@ -1931,14 +2055,14 @@
         "tikz-gallery",
         "typst"
       ],
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-29",
       "created_at": "2020-08-09",
       "archived": false,
       "categories": [
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -1967,9 +2091,13 @@
         {
           "date": "2026-12-29",
           "stars": 723
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 723
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.31,
       "is_new": false
@@ -1979,7 +2107,7 @@
       "url": "https://github.com/circuitikz/circuitikz",
       "description": "CircuiTikZ TeX/LaTeX package for drawing circuits ",
       "stars": 613,
-      "forks": 83,
+      "forks": 84,
       "language": "TeX",
       "topics": [
         "circuitikz",
@@ -1997,7 +2125,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2026,9 +2154,13 @@
         {
           "date": "2026-12-29",
           "stars": 613
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 613
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -1,
       "delta_30d": null,
       "velocity": 0.12,
       "is_new": false
@@ -2048,7 +2180,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2077,11 +2209,15 @@
         {
           "date": "2026-12-29",
           "stars": 541
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 541
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 1.76,
+      "velocity": 1.75,
       "is_new": false
     },
     "Foadsf/vintage-latex": {
@@ -2108,7 +2244,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2137,18 +2273,22 @@
         {
           "date": "2026-12-29",
           "stars": 456
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 456
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -1,
       "delta_30d": null,
-      "velocity": 4.11,
+      "velocity": 4.07,
       "is_new": true
     },
     "Noi1r/beamer-skill": {
       "full_name": "Noi1r/beamer-skill",
       "url": "https://github.com/Noi1r/beamer-skill",
       "description": "A Claude Code skill for creating, compiling, reviewing, and polishing academic Beamer LaTeX presentations. Full lifecycle workflow with quality scoring, pedagogical review, TikZ audit, and more.",
-      "stars": 397,
+      "stars": 398,
       "forks": 18,
       "language": "TeX",
       "topics": [],
@@ -2159,7 +2299,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2188,9 +2328,13 @@
         {
           "date": "2026-12-29",
           "stars": 397
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 398
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 4,
       "delta_30d": null,
       "velocity": 1.35,
       "is_new": false
@@ -2225,7 +2369,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2254,11 +2398,15 @@
         {
           "date": "2026-12-29",
           "stars": 364
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 364
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 4,
       "delta_30d": null,
-      "velocity": 1.64,
+      "velocity": 1.63,
       "is_new": false
     },
     "pgf-tikz/pgfplots": {
@@ -2283,7 +2431,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2312,9 +2460,13 @@
         {
           "date": "2026-12-29",
           "stars": 261
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 261
         }
       ],
-      "delta_7d": null,
+      "delta_7d": -2,
       "delta_30d": null,
       "velocity": 0.1,
       "is_new": false
@@ -2334,14 +2486,14 @@
         "tikz",
         "webapp"
       ],
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "created_at": "2024-07-25",
       "archived": false,
       "categories": [
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2370,9 +2522,13 @@
         {
           "date": "2026-12-29",
           "stars": 262
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 262
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 0.3,
       "is_new": false
@@ -2381,7 +2537,7 @@
       "full_name": "opentikz/opentikz",
       "url": "https://github.com/opentikz/opentikz",
       "description": "TikZ for paper diagrams, without hand-writing TikZ — copyable icons, editable templates, and a Claude Code skill",
-      "stars": 255,
+      "stars": 256,
       "forks": 9,
       "language": "TeX",
       "topics": [
@@ -2402,7 +2558,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2431,9 +2587,13 @@
         {
           "date": "2026-12-29",
           "stars": 255
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 256
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 1.24,
       "is_new": false
@@ -2457,7 +2617,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2486,9 +2646,13 @@
         {
           "date": "2026-12-29",
           "stars": 206
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 206
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.06,
       "is_new": false
@@ -2498,7 +2662,7 @@
       "url": "https://github.com/DxAThing/Gaokao-Math-Problems-Compilation",
       "description": "Open-source LaTeX & TikZ corpus and build pipeline for China Gaokao math exams (1952–2026): 777 papers, 16,321 problems, 3,599 vector figures.",
       "stars": 208,
-      "forks": 44,
+      "forks": 45,
       "language": "TeX",
       "topics": [
         "dataset",
@@ -2515,7 +2679,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2544,11 +2708,15 @@
         {
           "date": "2026-12-29",
           "stars": 208
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 208
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 9,
       "delta_30d": null,
-      "velocity": 1.15,
+      "velocity": 1.14,
       "is_new": false
     },
     "chingswy/Skill-Research-Figure": {
@@ -2556,7 +2724,7 @@
       "url": "https://github.com/chingswy/Skill-Research-Figure",
       "description": "用来画专业学术论文tikz图和手绘风格SVG图的Claude Code Skills",
       "stars": 199,
-      "forks": 4,
+      "forks": 5,
       "language": "Python",
       "topics": [],
       "pushed_at": "2026-09-11",
@@ -2566,7 +2734,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2595,9 +2763,13 @@
         {
           "date": "2026-12-29",
           "stars": 199
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 199
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 0.65,
       "is_new": false
@@ -2617,7 +2789,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2646,9 +2818,13 @@
         {
           "date": "2026-12-29",
           "stars": 177
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 177
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.04,
       "is_new": false
@@ -2677,7 +2853,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2706,11 +2882,15 @@
         {
           "date": "2026-12-29",
           "stars": 173
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 173
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
-      "velocity": 0.61,
+      "velocity": 0.6,
       "is_new": false
     },
     "JinLingxi/MathCyclus---Lingxi-Question-Bank-Assistant": {
@@ -2735,7 +2915,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2764,9 +2944,13 @@
         {
           "date": "2026-12-29",
           "stars": 171
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 171
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
       "velocity": 0.1,
       "is_new": false
@@ -2793,7 +2977,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2822,18 +3006,22 @@
         {
           "date": "2026-12-29",
           "stars": 140
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 140
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
-      "velocity": 0.5,
+      "velocity": 0.49,
       "is_new": false
     },
     "Feynman724/holograph": {
       "full_name": "Feynman724/holograph",
       "url": "https://github.com/Feynman724/holograph",
       "description": "Does your handwritten homework: a neural network (SDT) writes a Markdown/LaTeX solution out stroke by stroke, formulas and TikZ figures included, as an iPad-style PDF or a photo of paper.",
-      "stars": 134,
+      "stars": 139,
       "forks": 14,
       "language": "Python",
       "topics": [
@@ -2853,7 +3041,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2882,11 +3070,15 @@
         {
           "date": "2026-12-29",
           "stars": 134
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 139
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 9,
       "delta_30d": null,
-      "velocity": 4.32,
+      "velocity": 4.34,
       "is_new": true
     },
     "federicobrancasi/Deep-Learning": {
@@ -2912,7 +3104,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2941,9 +3133,13 @@
         {
           "date": "2026-12-29",
           "stars": 120
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 120
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.12,
       "is_new": false
@@ -2963,7 +3159,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -2992,11 +3188,15 @@
         {
           "date": "2026-12-29",
           "stars": 114
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 114
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 1.93,
+      "velocity": 1.9,
       "is_new": true
     },
     "database233/curves-retypeset": {
@@ -3022,7 +3222,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3051,11 +3251,15 @@
         {
           "date": "2026-12-29",
           "stars": 109
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 109
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
-      "velocity": 2.48,
+      "velocity": 2.42,
       "is_new": true
     },
     "fraserlove/nntikz": {
@@ -3077,7 +3281,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3106,9 +3310,13 @@
         {
           "date": "2026-12-29",
           "stars": 106
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 106
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.12,
       "is_new": false
@@ -3132,7 +3340,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3161,9 +3369,13 @@
         {
           "date": "2026-12-29",
           "stars": 102
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 102
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.03,
       "is_new": false
@@ -3189,7 +3401,7 @@
         "chart-diagram"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3214,9 +3426,13 @@
         {
           "date": "2026-12-29",
           "stars": 100
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 100
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.05,
       "is_new": false
@@ -3236,7 +3452,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3265,18 +3481,22 @@
         {
           "date": "2026-12-29",
           "stars": 198
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 198
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 1.49,
+      "velocity": 1.48,
       "is_new": false
     },
     "instruktlabs/kiln": {
       "full_name": "instruktlabs/kiln",
       "url": "https://github.com/instruktlabs/kiln",
       "description": "Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.",
-      "stars": 384,
+      "stars": 385,
       "forks": 50,
       "language": "JavaScript",
       "topics": [
@@ -3307,7 +3527,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3336,9 +3556,13 @@
         {
           "date": "2026-12-29",
           "stars": 384
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 385
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 6,
       "delta_30d": null,
       "velocity": 2.03,
       "is_new": false
@@ -3347,8 +3571,8 @@
       "full_name": "Leonxlnx/watershed",
       "url": "https://github.com/Leonxlnx/watershed",
       "description": "A 40-second 4K60 aerial film rendered from procedural 3D landscapes in Python, ModernGL and GLSL.",
-      "stars": 311,
-      "forks": 41,
+      "stars": 313,
+      "forks": 42,
       "language": "Python",
       "topics": [],
       "pushed_at": "2026-12-12",
@@ -3358,7 +3582,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3387,18 +3611,22 @@
         {
           "date": "2026-12-29",
           "stars": 311
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 313
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 5,
       "delta_30d": null,
-      "velocity": 18.29,
+      "velocity": 17.39,
       "is_new": true
     },
     "LucasJRamos/spritekiln": {
       "full_name": "LucasJRamos/spritekiln",
       "url": "https://github.com/LucasJRamos/spritekiln",
       "description": "Animated pixel-art sprites (8-direction top-down or side view) from procedural 3D models in YAML, built to be driven by coding AIs. Exports to Godot, Unity, MonoGame or any engine.",
-      "stars": 242,
+      "stars": 245,
       "forks": 30,
       "language": "Python",
       "topics": [
@@ -3423,7 +3651,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3452,18 +3680,22 @@
         {
           "date": "2026-12-29",
           "stars": 242
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 245
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 19,
       "delta_30d": null,
-      "velocity": 3.51,
+      "velocity": 3.5,
       "is_new": true
     },
     "koerye/foliage-mass-prototype": {
       "full_name": "koerye/foliage-mass-prototype",
       "url": "https://github.com/koerye/foliage-mass-prototype",
       "description": "Vegetation Studio - Real-time procedural 3D foliage & tree generator (Three.js + TypeScript + WebGL 2) with SpeedTree-style branch editing, AI image-to-plant synthesis, procedural 3D bark, LOD optimization, and GLB export.",
-      "stars": 224,
+      "stars": 230,
       "forks": 28,
       "language": "TypeScript",
       "topics": [
@@ -3483,7 +3715,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3512,11 +3744,15 @@
         {
           "date": "2026-12-29",
           "stars": 224
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 230
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 41,
       "delta_30d": null,
-      "velocity": 5.74,
+      "velocity": 5.75,
       "is_new": true
     },
     "shun126/DungeonGenerator": {
@@ -3545,7 +3781,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3574,9 +3810,13 @@
         {
           "date": "2026-12-29",
           "stars": 175
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 175
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 0.12,
       "is_new": false
@@ -3585,8 +3825,8 @@
       "full_name": "00vchannel/00GameDevs-VFX-Library",
       "url": "https://github.com/00vchannel/00GameDevs-VFX-Library",
       "description": "100+ procedural 3D VFX for Three.js — zero textures, zero GLBs, pure MIT JavaScript modules. Preview live, install in one command.",
-      "stars": 253,
-      "forks": 28,
+      "stars": 279,
+      "forks": 32,
       "language": "JavaScript",
       "topics": [
         "game-assets",
@@ -3602,14 +3842,14 @@
         "web-games",
         "webgl"
       ],
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-29",
       "created_at": "2026-11-03",
       "archived": false,
       "categories": [
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3638,11 +3878,15 @@
         {
           "date": "2026-12-29",
           "stars": 253
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 279
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 132,
       "delta_30d": null,
-      "velocity": 4.52,
+      "velocity": 4.89,
       "is_new": true
     },
     "gaoypeng/3dcodebench": {
@@ -3667,7 +3911,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3696,11 +3940,15 @@
         {
           "date": "2026-12-29",
           "stars": 126
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 126
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 0.58,
+      "velocity": 0.57,
       "is_new": false
     },
     "ringhyacinth/Meow-Generator": {
@@ -3727,7 +3975,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3756,9 +4004,13 @@
         {
           "date": "2026-12-29",
           "stars": 125
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 125
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.8,
       "is_new": false
@@ -3790,7 +4042,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3819,11 +4071,15 @@
         {
           "date": "2026-12-29",
           "stars": 124
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 124
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 7,
       "delta_30d": null,
-      "velocity": 8.27,
+      "velocity": 7.75,
       "is_new": true
     },
     "Lone3m-tech/prism-holo-pack": {
@@ -3841,7 +4097,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3870,11 +4126,15 @@
         {
           "date": "2026-12-29",
           "stars": 99
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 99
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 8,
       "delta_30d": null,
-      "velocity": 2.36,
+      "velocity": 2.3,
       "is_new": true
     },
     "hoork/roommate": {
@@ -3892,7 +4152,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3921,9 +4181,13 @@
         {
           "date": "2026-12-29",
           "stars": 72
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 72
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.11,
       "is_new": false
@@ -3952,7 +4216,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -3981,9 +4245,13 @@
         {
           "date": "2026-12-29",
           "stars": 70
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 70
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.57,
       "is_new": false
@@ -4003,7 +4271,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -4032,11 +4300,15 @@
         {
           "date": "2026-12-29",
           "stars": 65
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 65
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 1.81,
+      "velocity": 1.76,
       "is_new": true
     },
     "princeton-vl/procfunc": {
@@ -4054,7 +4326,7 @@
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -4083,9 +4355,13 @@
         {
           "date": "2026-12-29",
           "stars": 60
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 60
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.26,
       "is_new": false
@@ -4108,14 +4384,14 @@
         "vfx-software",
         "windows-software-2026"
       ],
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-30",
       "created_at": "2026-05-26",
       "archived": false,
       "categories": [
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -4144,9 +4420,13 @@
         {
           "date": "2026-12-29",
           "stars": 57
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 57
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.26,
       "is_new": false
@@ -4187,7 +4467,7 @@
           "stars": 2616
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.54,
       "is_new": false
@@ -4223,7 +4503,7 @@
           "stars": 1624
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.32,
       "is_new": false
@@ -4250,7 +4530,7 @@
           "stars": 1512
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.48,
       "is_new": false
@@ -4277,7 +4557,7 @@
           "stars": 1376
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 1.0,
       "is_new": false
@@ -4318,7 +4598,7 @@
           "stars": 1230
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.6,
       "is_new": false
@@ -4366,7 +4646,7 @@
           "stars": 1090
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.54,
       "is_new": false
@@ -4396,7 +4676,7 @@
           "stars": 642
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.12,
       "is_new": false
@@ -4428,7 +4708,7 @@
           "stars": 605
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.17,
       "is_new": false
@@ -4464,7 +4744,7 @@
           "stars": 489
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.11,
       "is_new": false
@@ -4497,7 +4777,7 @@
           "stars": 477
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.5,
       "is_new": false
@@ -4527,9 +4807,9 @@
           "stars": 442
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 0.97,
+      "velocity": 0.96,
       "is_new": false
     },
     "openmusic-project/openmusic": {
@@ -4559,7 +4839,7 @@
           "stars": 431
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.14,
       "is_new": false
@@ -4597,9 +4877,9 @@
           "stars": 307
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 0.23,
+      "velocity": 0.22,
       "is_new": false
     },
     "OfficialDonut/VisualBukkit": {
@@ -4624,7 +4904,7 @@
           "stars": 290
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.12,
       "is_new": false
@@ -4658,7 +4938,7 @@
           "stars": 250
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.05,
       "is_new": false
@@ -4691,7 +4971,7 @@
           "stars": 250
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.17,
       "is_new": false
@@ -4729,7 +5009,7 @@
           "stars": 228
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.13,
       "is_new": false
@@ -4761,7 +5041,7 @@
           "stars": 208
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.49,
       "is_new": false
@@ -4791,7 +5071,7 @@
           "stars": 205
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.08,
       "is_new": false
@@ -4823,7 +5103,7 @@
           "stars": 176
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.05,
       "is_new": false
@@ -4867,7 +5147,7 @@
           "stars": 170
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.05,
       "is_new": false
@@ -4914,7 +5194,7 @@
           "stars": 164
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.04,
       "is_new": false
@@ -4923,7 +5203,7 @@
       "full_name": "3b1b/videos",
       "url": "https://github.com/3b1b/videos",
       "description": "Code for the manim-generated scenes used in 3blue1brown videos",
-      "stars": 11652,
+      "stars": 11658,
       "forks": 2090,
       "language": "Python",
       "topics": [],
@@ -4934,7 +5214,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -4963,9 +5243,13 @@
         {
           "date": "2026-12-29",
           "stars": 11652
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 11658
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 28,
       "delta_30d": null,
       "velocity": 5.32,
       "is_new": false
@@ -4974,8 +5258,8 @@
       "full_name": "doorlessai/explainer-video",
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 7586,
-      "forks": 1222,
+      "stars": 7824,
+      "forks": 1254,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -5006,7 +5290,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5035,19 +5319,23 @@
         {
           "date": "2026-12-29",
           "stars": 7586
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7824
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2298,
       "delta_30d": null,
-      "velocity": 329.83,
+      "velocity": 326.0,
       "is_new": true
     },
     "iart-ai/motion-skills": {
       "full_name": "iart-ai/motion-skills",
       "url": "https://github.com/iart-ai/motion-skills",
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
-      "stars": 3876,
-      "forks": 473,
+      "stars": 3920,
+      "forks": 482,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -5078,7 +5366,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5107,19 +5395,23 @@
         {
           "date": "2026-12-29",
           "stars": 3876
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3920
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 359,
       "delta_30d": null,
-      "velocity": 20.4,
+      "velocity": 20.52,
       "is_new": false
     },
     "HarleyCoops/Math-To-Manim": {
       "full_name": "HarleyCoops/Math-To-Manim",
       "url": "https://github.com/HarleyCoops/Math-To-Manim",
       "description": "Create Epic Math and Physics Animations & Study Notes From Text and Images.",
-      "stars": 3499,
-      "forks": 399,
+      "stars": 3508,
+      "forks": 402,
       "language": "Python",
       "topics": [
         "animation",
@@ -5129,14 +5421,14 @@
         "physics",
         "python"
       ],
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-29",
       "created_at": "2025-01-20",
       "archived": false,
       "categories": [
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5165,19 +5457,23 @@
         {
           "date": "2026-12-29",
           "stars": 3499
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3508
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 117,
       "delta_30d": null,
-      "velocity": 4.94,
+      "velocity": 4.95,
       "is_new": false
     },
     "academa-labs/manimgx": {
       "full_name": "academa-labs/manimgx",
       "url": "https://github.com/academa-labs/manimgx",
       "description": "The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.",
-      "stars": 3177,
-      "forks": 231,
+      "stars": 3181,
+      "forks": 234,
       "language": "Python",
       "topics": [],
       "pushed_at": "2026-12-28",
@@ -5187,7 +5483,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5216,11 +5512,15 @@
         {
           "date": "2026-12-29",
           "stars": 3177
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3181
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 43,
       "delta_30d": null,
-      "velocity": 37.38,
+      "velocity": 36.99,
       "is_new": true
     },
     "jeertmans/manim-slides": {
@@ -5245,7 +5545,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5274,9 +5574,13 @@
         {
           "date": "2026-12-29",
           "stars": 1019
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1019
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.62,
       "is_new": false
@@ -5285,7 +5589,7 @@
       "full_name": "marcelo-earth/generative-manim",
       "url": "https://github.com/marcelo-earth/generative-manim",
       "description": "🎨 LLM for video generation ⚡️",
-      "stars": 955,
+      "stars": 954,
       "forks": 141,
       "language": "Python",
       "topics": [
@@ -5311,7 +5615,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5340,9 +5644,13 @@
         {
           "date": "2026-12-29",
           "stars": 955
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 954
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.69,
       "is_new": false
@@ -5360,14 +5668,14 @@
         "ranim",
         "rust"
       ],
-      "pushed_at": "2026-12-28",
+      "pushed_at": "2026-12-30",
       "created_at": "2024-11-13",
       "archived": false,
       "categories": [
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5396,18 +5704,22 @@
         {
           "date": "2026-12-29",
           "stars": 672
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 672
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 0.87,
+      "velocity": 0.86,
       "is_new": false
     },
     "J-Rios/TLG_JoinCaptchaBot": {
       "full_name": "J-Rios/TLG_JoinCaptchaBot",
       "url": "https://github.com/J-Rios/TLG_JoinCaptchaBot",
       "description": "Telegram Bot to verify if users joining a group are human. The Bot sends a captcha challenge to each new user and removes those who fail to solve it within a specified time.",
-      "stars": 630,
+      "stars": 631,
       "forks": 238,
       "language": "Python",
       "topics": [
@@ -5429,7 +5741,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5458,9 +5770,13 @@
         {
           "date": "2026-12-29",
           "stars": 630
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 631
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.21,
       "is_new": false
@@ -5487,7 +5803,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5516,9 +5832,13 @@
         {
           "date": "2026-12-29",
           "stars": 564
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 564
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 0.3,
       "is_new": false
@@ -5538,7 +5858,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5567,11 +5887,15 @@
         {
           "date": "2026-12-29",
           "stars": 540
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 540
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 1.62,
+      "velocity": 1.61,
       "is_new": false
     },
     "Wing900/ManimCat": {
@@ -5603,7 +5927,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5632,9 +5956,13 @@
         {
           "date": "2026-12-29",
           "stars": 528
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 528
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
       "velocity": 1.55,
       "is_new": false
@@ -5643,7 +5971,7 @@
       "full_name": "gmidave/ai-motion-studio",
       "url": "https://github.com/gmidave/ai-motion-studio",
       "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-      "stars": 688,
+      "stars": 707,
       "forks": 101,
       "language": "Shell",
       "topics": [
@@ -5662,7 +5990,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5691,11 +6019,15 @@
         {
           "date": "2026-12-29",
           "stars": 688
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 707
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 246,
       "delta_30d": null,
-      "velocity": 57.33,
+      "velocity": 54.38,
       "is_new": true
     },
     "JazonJiao/Manim.js": {
@@ -5713,7 +6045,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5742,9 +6074,13 @@
         {
           "date": "2026-12-29",
           "stars": 460
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 460
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.15,
       "is_new": false
@@ -5766,7 +6102,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5795,9 +6131,13 @@
         {
           "date": "2026-12-29",
           "stars": 416
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 416
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.21,
       "is_new": false
@@ -5838,7 +6178,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5867,18 +6207,22 @@
         {
           "date": "2026-12-29",
           "stars": 363
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 363
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 2,
       "delta_30d": null,
-      "velocity": 3.95,
+      "velocity": 3.9,
       "is_new": true
     },
     "syydaniel/awesome-code-animation": {
       "full_name": "syydaniel/awesome-code-animation",
       "url": "https://github.com/syydaniel/awesome-code-animation",
       "description": "用代码做动画、做 MV 的开源项目，按画风分好了，每周更新。Open-source tools for making animations and music videos with code, sorted by visual style.",
-      "stars": 352,
+      "stars": 353,
       "forks": 33,
       "language": "HTML",
       "topics": [
@@ -5900,7 +6244,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5929,19 +6273,23 @@
         {
           "date": "2026-12-29",
           "stars": 352
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 353
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 26,
       "delta_30d": null,
-      "velocity": 6.29,
+      "velocity": 6.19,
       "is_new": true
     },
     "Yusuke710/manim-skill": {
       "full_name": "Yusuke710/manim-skill",
       "url": "https://github.com/Yusuke710/manim-skill",
       "description": "SKILL.md for creating animations with Manim. ",
-      "stars": 254,
-      "forks": 30,
+      "stars": 255,
+      "forks": 31,
       "language": "HTML",
       "topics": [
         "3b1b",
@@ -5963,7 +6311,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -5992,9 +6340,13 @@
         {
           "date": "2026-12-29",
           "stars": 254
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 255
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 5,
       "delta_30d": null,
       "velocity": 0.73,
       "is_new": false
@@ -6003,7 +6355,7 @@
       "full_name": "LeaddeOpenLab/awesome-opus-5-5-video-prompts",
       "url": "https://github.com/LeaddeOpenLab/awesome-opus-5-5-video-prompts",
       "description": "Claude Opus 5.5 video prompts for motion graphics, explainers, 3D scenes and interactive demos. Browse by use case, with previews, required inputs and tools.",
-      "stars": 215,
+      "stars": 216,
       "forks": 27,
       "language": "JavaScript",
       "topics": [
@@ -6031,7 +6383,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6060,11 +6412,15 @@
         {
           "date": "2026-12-29",
           "stars": 215
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 216
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 3,
       "delta_30d": null,
-      "velocity": 2.34,
+      "velocity": 2.32,
       "is_new": true
     },
     "rainbowyuyu/manim_extend_rainbow": {
@@ -6087,7 +6443,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6116,9 +6472,13 @@
         {
           "date": "2026-12-29",
           "stars": 208
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 208
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.28,
       "is_new": false
@@ -6145,7 +6505,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6174,9 +6534,13 @@
         {
           "date": "2026-12-29",
           "stars": 188
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 188
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.1,
       "is_new": false
@@ -6196,7 +6560,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6225,11 +6589,15 @@
         {
           "date": "2026-12-29",
           "stars": 144
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 144
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 1.73,
+      "velocity": 1.71,
       "is_new": true
     },
     "HarleyCoops/KimiK3Manim": {
@@ -6254,7 +6622,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6283,9 +6651,13 @@
         {
           "date": "2026-12-29",
           "stars": 144
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 144
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.34,
       "is_new": false
@@ -6294,7 +6666,7 @@
       "full_name": "qualixar/brief2mp4",
       "url": "https://github.com/qualixar/brief2mp4",
       "description": "Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking characters. Also installs brief2motion for animated websites. Free, MIT.",
-      "stars": 159,
+      "stars": 162,
       "forks": 30,
       "language": "Python",
       "topics": [
@@ -6326,7 +6698,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6355,11 +6727,15 @@
         {
           "date": "2026-12-29",
           "stars": 159
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 162
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 18,
       "delta_30d": null,
-      "velocity": 3.53,
+      "velocity": 3.52,
       "is_new": true
     },
     "yongkyuns/noon": {
@@ -6377,7 +6753,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6406,9 +6782,13 @@
         {
           "date": "2026-12-29",
           "stars": 144
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 144
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 1,
       "delta_30d": null,
       "velocity": 0.08,
       "is_new": false
@@ -6418,7 +6798,7 @@
       "url": "https://github.com/leodavincs/kalem",
       "description": "Claude Code skill: her sahnenin kendi kalemi var. Videoyu sahnelere böler, her sahneye uygun motoru seçer (Paper.js, PixiJS, HyperFrames, Three.js, Manim).",
       "stars": 133,
-      "forks": 17,
+      "forks": 16,
       "language": "Python",
       "topics": [
         "animation",
@@ -6437,7 +6817,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6466,11 +6846,15 @@
         {
           "date": "2026-12-29",
           "stars": 133
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 133
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
-      "velocity": 2.29,
+      "velocity": 2.25,
       "is_new": true
     },
     "makefinks/manim-generator": {
@@ -6499,7 +6883,7 @@
         "motion-visual-reasoning"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-23",
@@ -6528,9 +6912,13 @@
         {
           "date": "2026-12-29",
           "stars": 124
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 124
         }
       ],
-      "delta_7d": null,
+      "delta_7d": 0,
       "delta_30d": null,
       "velocity": 0.18,
       "is_new": false
@@ -6575,34 +6963,74 @@
       ],
       "delta_7d": null,
       "delta_30d": null,
-      "velocity": 1.66,
+      "velocity": 1.63,
       "is_new": true
     },
     "tuzuminami/symplect3d": {
       "full_name": "tuzuminami/symplect3d",
       "url": "https://github.com/tuzuminami/symplect3d",
       "description": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
-      "stars": 69,
-      "forks": 4,
+      "stars": 100,
+      "forks": 10,
       "language": "Rust",
       "topics": [],
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-30",
       "created_at": "2026-12-27",
       "archived": false,
       "categories": [
         "3d-cad-scene"
       ],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "history": [
         {
           "date": "2026-12-29",
           "stars": 69
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 100
         }
       ],
       "delta_7d": null,
       "delta_30d": null,
-      "velocity": 34.5,
+      "velocity": 33.33,
+      "is_new": true
+    },
+    "petergpt/astra-hand": {
+      "full_name": "petergpt/astra-hand",
+      "url": "https://github.com/petergpt/astra-hand",
+      "description": "Six procedural 3D hands by GPT-6.3-Astra. Render eight movements offline in C++20 or compare them in the browser.",
+      "stars": 53,
+      "forks": 7,
+      "language": "C++",
+      "topics": [
+        "3d-modeling",
+        "animation",
+        "computer-graphics",
+        "cpp20",
+        "procedural-modeling",
+        "ray-tracing",
+        "webassembly",
+        "webgl"
+      ],
+      "pushed_at": "2026-12-27",
+      "created_at": "2026-12-27",
+      "archived": false,
+      "categories": [
+        "3d-cad-scene"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "stars": 53
+        }
+      ],
+      "delta_7d": null,
+      "delta_30d": null,
+      "velocity": 17.67,
       "is_new": true
     }
   }

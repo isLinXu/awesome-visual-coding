@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-29**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2026-12-30**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -10,8 +10,8 @@
 | 收录论文（全量库） | 198 |
 | 文档内可浏览条目 | 198 |
 | 近 7 天新发布 | 5 |
-| 跟踪仓库 | 123 |
-| 跟踪仓库总 star | 176,902 |
+| 跟踪仓库 | 124 |
+| 跟踪仓库总 star | 177,373 |
 
 ## 🧩 Unified Code-as-Representation · 近 7 天新发布 2 篇
 
@@ -40,4 +40,15 @@ _本周没有新发布的命中论文，赛道可能进入平台期，或关键�
 
 ## 🚀 仓库增速榜（近 7 天 star 增量）
 
-_增速数据需要至少两天的 star 快照，明天起开始累积。_
+| 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
+| :-- | --: | --: | --: | :-- |
+| [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video) | 7,824 | +2,298 | — | motion-visual-reasoning |
+| [**iart-ai/motion-skills**](https://github.com/iart-ai/motion-skills) | 3,920 | +359 | — | motion-visual-reasoning |
+| [**gmidave/ai-motion-studio**](https://github.com/gmidave/ai-motion-studio) | 707 | +246 | — | motion-visual-reasoning |
+| [**00vchannel/00GameDevs-VFX-Library**](https://github.com/00vchannel/00GameDevs-VFX-Library) | 279 | +132 | — | 3d-cad-scene |
+| [**HarleyCoops/Math-To-Manim**](https://github.com/HarleyCoops/Math-To-Manim) | 3,508 | +117 | — | motion-visual-reasoning |
+| [**QwenLM/Qwen-SVG**](https://github.com/QwenLM/Qwen-SVG) | 3,966 | +111 | — | unified-code-gen |
+| [**abi/screenshot-to-code**](https://github.com/abi/screenshot-to-code) | 81,966 | +60 | — | ui-web-code |
+| [**kevinraymond/florilegium**](https://github.com/kevinraymond/florilegium) | 1,778 | +45 | — | chart-diagram |
+| [**academa-labs/manimgx**](https://github.com/academa-labs/manimgx) | 3,181 | +43 | — | motion-visual-reasoning |
+| [**karlmoriaty/AxureRP-return-rp**](https://github.com/karlmoriaty/AxureRP-return-rp) | 119 | +41 | — | ui-web-code |
