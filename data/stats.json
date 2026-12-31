@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T08:52:23Z",
-  "papers_total": 198,
-  "papers_in_docs": 198,
+  "generated_at": "2026-12-31T08:50:08Z",
+  "papers_total": 201,
+  "papers_in_docs": 201,
   "papers_new_7d": 5,
-  "papers_last_30d": 30,
+  "papers_last_30d": 31,
   "repos_total": 124,
-  "repos_stars_total": 177373,
+  "repos_stars_total": 177975,
   "categories": {
     "unified-code-gen": {
       "name": "Unified Code-as-Representation",
       "papers": 34,
       "papers_last_30d": 8,
-      "papers_new_7d": 2,
+      "papers_new_7d": 1,
       "rows_in_doc": 34
     },
     "svg-vector": {
       "name": "SVG & Vector Graphics",
-      "papers": 39,
-      "papers_last_30d": 7,
-      "papers_new_7d": 1,
-      "rows_in_doc": 39
+      "papers": 40,
+      "papers_last_30d": 8,
+      "papers_new_7d": 2,
+      "rows_in_doc": 40
     },
     "ui-web-code": {
       "name": "UI, Web & Frontend Code",
       "papers": 20,
-      "papers_last_30d": 2,
+      "papers_last_30d": 1,
       "papers_new_7d": 0,
       "rows_in_doc": 20
     },
     "chart-diagram": {
       "name": "Charts, Diagrams & TikZ",
-      "papers": 34,
+      "papers": 35,
       "papers_last_30d": 1,
       "papers_new_7d": 0,
-      "rows_in_doc": 34
+      "rows_in_doc": 35
     },
     "3d-cad-scene": {
       "name": "3D, CAD, Shader & Scene Code",
-      "papers": 50,
-      "papers_last_30d": 8,
+      "papers": 51,
+      "papers_last_30d": 9,
       "papers_new_7d": 1,
-      "rows_in_doc": 50
+      "rows_in_doc": 51
     },
     "motion-visual-reasoning": {
       "name": "Animation & Code-Driven Reasoning",

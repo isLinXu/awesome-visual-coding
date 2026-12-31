@@ -38,6 +38,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-21 | **Drawing Feynman Diagrams with the TikZ Library feynmangraphz** | Michael Ratz | This article describes feynmangraphz, a TikZ library for drawing Feynman diagrams… | [📄 2612.47853](https://arxiv.org/abs/2612.47853) `hep-ph` |
 | 2026-11-30 | **SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications** | Hyeonseok Kang, Hyuk Namgoong et al. | A scientific chart both represents experimental data and serves as evidence for the message an… | [📄 2611.41210](https://arxiv.org/abs/2611.41210) `cs.CL` |
 | 2026-11-23 | **Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs** | Yuhan Bian, Haoyu Liu et al. | In recent years, multimodal large language models (MLLMs) have achieved significant progress in… | [📄 2611.31345](https://arxiv.org/abs/2611.31345) `cs.AI` |
 | 2026-11-20 | **Sketch2TikZ: Multi-Reward Reinforcement Learning for Converting Hand-Drawn Sketches to Executable TikZ** | Shubham Paliwal, Arushi Jain et al. | Automatic digitization of hand-drawn sketches into editable formats is crucial for modern docum… | [📄 2611.27620](https://arxiv.org/abs/2611.27620) `cs.CV` |

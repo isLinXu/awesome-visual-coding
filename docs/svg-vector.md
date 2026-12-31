@@ -47,6 +47,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-30 | **What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests** | Bo-Kai Liao | DreamDraw v40, an open text-to-vector generator that produces layered… | [📄 2612.48847](https://arxiv.org/abs/2612.48847) `cs.CV` |
 | 2026-12-24 | **Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation** | Qingman Wu, Hanhui Li et al. | Current autoregressive generation of scalable vector graphics (SVG) often struggles to maintain… | [📄 2612.40242](https://arxiv.org/abs/2612.40242) `cs.CV` |
 | 2026-12-17 | **Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations** | Meng Lou, Linwei Chen et al. | Scalable Vector Graphics (SVG) and related vector formats encode images as editable… | [📄 2612.27804](https://arxiv.org/abs/2612.27804) `cs.CV` |
 | 2026-12-11 | **LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing** | Minrui Huang, Miuyi Chan et al. | Multimodal large language models can generate Scalable Vector Graphics (SVG) from text or image… | [📄 2612.18432](https://arxiv.org/abs/2612.18432) `cs.AI` |

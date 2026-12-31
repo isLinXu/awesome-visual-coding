@@ -41,6 +41,7 @@
 <!-- table:start papers -->
 | 日期 | 论文 | 作者 | 核心贡献 | 链接 |
 | :-- | :-- | :-- | :-- | :-- |
+| 2026-12-29 | **ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models** | Leeyam Gabay, Michael Werman | Vision-language models can now translate an image directly into working code… | [📄 2612.47350](https://arxiv.org/abs/2612.47350) `cs.CV` |
 | 2026-12-23 | **Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation** | Qinfeng Xiao, Chenhan Jiang et al. | Frontier MLLMs excel at structured mechanical CAD modeling… | [📄 2612.39734](https://arxiv.org/abs/2612.39734) `cs.CV` |
 | 2026-12-21 | **PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization** | Zhijing Yang, Jiahan Chen et al. | Large language models have enabled Text-to-CAD systems that generate editable parametric models… | [📄 2612.35089](https://arxiv.org/abs/2612.35089) `cs.CV` |
 | 2026-12-15 | **DraftForge: Dimensioned Engineering Drawings to CadQuery** | Siddhartha Datta | Mechanical parts are still often specified by 2D engineering drawings… | [📄 2612.23643](https://arxiv.org/abs/2612.23643) `cs.AI` |
