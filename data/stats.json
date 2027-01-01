@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T08:50:08Z",
+  "generated_at": "2027-01-01T09:04:24Z",
   "papers_total": 201,
   "papers_in_docs": 201,
-  "papers_new_7d": 5,
-  "papers_last_30d": 31,
+  "papers_new_7d": 4,
+  "papers_last_30d": 30,
   "repos_total": 124,
-  "repos_stars_total": 177975,
+  "repos_stars_total": 178598,
   "categories": {
     "unified-code-gen": {
       "name": "Unified Code-as-Representation",
@@ -18,7 +18,7 @@
       "name": "SVG & Vector Graphics",
       "papers": 40,
       "papers_last_30d": 8,
-      "papers_new_7d": 2,
+      "papers_new_7d": 1,
       "rows_in_doc": 40
     },
     "ui-web-code": {
@@ -38,7 +38,7 @@
     "3d-cad-scene": {
       "name": "3D, CAD, Shader & Scene Code",
       "papers": 51,
-      "papers_last_30d": 9,
+      "papers_last_30d": 8,
       "papers_new_7d": 1,
       "rows_in_doc": 51
     },
