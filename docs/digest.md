@@ -1,6 +1,6 @@
 # 📬 自动周报 / Digest
 
-> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2027-01-01**。
+> 本文件由 `scripts/update_metadata.py` 自动生成，最后更新 **2027-01-02**。
 > 统计窗口：收录「论文发布日」落在近 7 天内的条目（不是抓取日）。
 
 ## 概览
@@ -10,8 +10,8 @@
 | 收录论文（全量库） | 201 |
 | 文档内可浏览条目 | 201 |
 | 近 7 天新发布 | 4 |
-| 跟踪仓库 | 124 |
-| 跟踪仓库总 star | 178,598 |
+| 跟踪仓库 | 126 |
+| 跟踪仓库总 star | 179,379 |
 
 ## 🧩 Unified Code-as-Representation · 近 7 天新发布 1 篇
 
@@ -41,13 +41,13 @@ _本周没有新发布的命中论文，赛道可能进入平台期，或关键�
 
 | 项目 | ⭐ | 7 日 Δ | 30 日 Δ | 赛道 |
 | :-- | --: | --: | --: | :-- |
-| [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video) | 8,375 | +2,115 | — | motion-visual-reasoning |
-| [**iart-ai/motion-skills**](https://github.com/iart-ai/motion-skills) | 4,012 | +327 | — | motion-visual-reasoning |
-| [**gmidave/ai-motion-studio**](https://github.com/gmidave/ai-motion-studio) | 751 | +180 | — | motion-visual-reasoning |
-| [**00vchannel/00GameDevs-VFX-Library**](https://github.com/00vchannel/00GameDevs-VFX-Library) | 345 | +155 | — | 3d-cad-scene |
-| [**HarleyCoops/Math-To-Manim**](https://github.com/HarleyCoops/Math-To-Manim) | 3,522 | +108 | — | motion-visual-reasoning |
-| [**QwenLM/Qwen-SVG**](https://github.com/QwenLM/Qwen-SVG) | 3,981 | +68 | — | unified-code-gen |
-| [**kevinraymond/florilegium**](https://github.com/kevinraymond/florilegium) | 1,780 | +44 | — | chart-diagram |
-| [**abi/screenshot-to-code**](https://github.com/abi/screenshot-to-code) | 81,976 | +41 | — | ui-web-code |
-| [**academa-labs/manimgx**](https://github.com/academa-labs/manimgx) | 3,190 | +41 | — | motion-visual-reasoning |
-| [**koerye/foliage-mass-prototype**](https://github.com/koerye/foliage-mass-prototype) | 238 | +36 | — | 3d-cad-scene |
+| [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video) | 8,701 | +2,157 | — | motion-visual-reasoning |
+| [**iart-ai/motion-skills**](https://github.com/iart-ai/motion-skills) | 4,051 | +319 | — | motion-visual-reasoning |
+| [**00vchannel/00GameDevs-VFX-Library**](https://github.com/00vchannel/00GameDevs-VFX-Library) | 377 | +179 | — | 3d-cad-scene |
+| [**gmidave/ai-motion-studio**](https://github.com/gmidave/ai-motion-studio) | 760 | +150 | — | motion-visual-reasoning |
+| [**HarleyCoops/Math-To-Manim**](https://github.com/HarleyCoops/Math-To-Manim) | 3,527 | +106 | — | motion-visual-reasoning |
+| [**abi/screenshot-to-code**](https://github.com/abi/screenshot-to-code) | 82,001 | +68 | — | ui-web-code |
+| [**QwenLM/Qwen-SVG**](https://github.com/QwenLM/Qwen-SVG) | 3,985 | +52 | — | unified-code-gen |
+| [**kevinraymond/florilegium**](https://github.com/kevinraymond/florilegium) | 1,780 | +42 | — | chart-diagram |
+| [**academa-labs/manimgx**](https://github.com/academa-labs/manimgx) | 3,195 | +41 | — | motion-visual-reasoning |
+| [**koerye/foliage-mass-prototype**](https://github.com/koerye/foliage-mass-prototype) | 242 | +32 | — | 3d-cad-scene |

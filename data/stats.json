@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T09:04:24Z",
+  "generated_at": "2027-01-02T08:43:48Z",
   "papers_total": 201,
   "papers_in_docs": 201,
   "papers_new_7d": 4,
   "papers_last_30d": 30,
-  "repos_total": 124,
-  "repos_stars_total": 178598,
+  "repos_total": 126,
+  "repos_stars_total": 179379,
   "categories": {
     "unified-code-gen": {
       "name": "Unified Code-as-Representation",
